@@ -1,0 +1,45 @@
+{
+ "path": "/website-with-no-monthly-fees/",
+ "title": "Website with No Monthly Fees",
+ "h1": "Website with No Monthly Fees",
+ "description": "You can get a website that costs nothing each month. It runs on Cloudflare Pages and GitHub, so hosting is $0 / month and you own the code, content, and",
+ "html": "<h1>Website with No Monthly Fees</h1>\n<p>You can get a website that costs nothing each month. It runs on Cloudflare Pages and GitHub, so hosting is $0 / month and you own the code, content, and domain outright.</p>\n<h2>How the Launch package works</h2>\n<ol><li>Choose the <b>Launch</b> package – $2,950 for up to 5 pages, custom design, contact forms and basic SEO.</li><li>Pay a 50 % deposit; we begin design and development.</li><li>In about a week we deliver the site and host it on Cloudflare Pages and GitHub at $0 / month.</li><li>After launch you receive 90 days of free care; after that you can add a care plan or cancel anytime.</li></ol>\n<h2>What you receive</h2>\n<ul><li><b>Launch package</b>: $2,950, up to 5 pages, custom design, contact forms, SEO basics.</li><li><b>Hosting</b>: $0 / month on Cloudflare Pages and GitHub.</li><li><b>Ownership</b>: Full rights to the code, content, and domain.</li><li><b>Payment terms</b>: 50 % deposit, balance due at launch.</li><li><b>Support</b>: 90 days of free care, optional care plans at $295 / month or $595 / month, cancel any time.</li></ul>\n<h2>FAQ</h2>\n<p><b>Do I pay any ongoing hosting fees?</b> No. Hosting is provided on Cloudflare Pages and GitHub at $0 / month.</p>\n<p><b>What if I’m not happy with the design?</b> The free homepage remake lets you try a design with no call or payment details; you keep the design even if you decide not to proceed.</p>\n<p><b>What happens after the 90‑day free care period?</b> You may continue with a care plan for $295 / month or $595 / month, or manage the site yourself with no required fees.</p>\n<h2>Next step</h2>\n<p>Start your no‑monthly‑fee website by selecting the Launch package below.</p>\n<p><a href=\"/custom-website-launch-package/\">Get started with the Launch package</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Do I pay any ongoing hosting fees?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Hosting is provided on Cloudflare Pages and GitHub at $0 / month."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What if I’m not happy with the design?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The free homepage remake lets you try a design with no call or payment details; you keep the design even if you decide not to proceed."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What happens after the 90‑day free care period?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You may continue with a care plan for $295 / month or $595 / month, or manage the site yourself with no required fees."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "website with no monthly fees"
+ ],
+ "updated": "2026-11-30",
+ "draft_id": "d76ae4757b",
+ "source": "seo"
+}
