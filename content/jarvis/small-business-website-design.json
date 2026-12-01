@@ -1,0 +1,45 @@
+{
+ "path": "/small-business-website-design/",
+ "title": "Small Business Website Design",
+ "h1": "Small Business Website Design",
+ "description": "Everbuilt Studio builds a custom website that you own outright, with all code, content, and domain in your hands. You get a professional site designed for",
+ "html": "<h1>Small Business Website Design</h1>\n<p>Everbuilt Studio builds a custom website that you own outright, with all code, content, and domain in your hands. You get a professional site designed for a small business, hosted for $0 /month on Cloudflare Pages and GitHub.</p>\n<h2>How the process works</h2>\n<ol><li><b>Free homepage remake</b> – Submit your current URL and we rebuild the homepage at no cost. If you don’t like the result, you keep the design.</li><li><b>Choose a launch package</b> – The Custom Website Launch Package includes up to 5 pages, a custom design, contact forms, and basic SEO for <b>$2,950</b> (50 % deposit, balance at launch). Turnaround is about a week.</li><li><b>Add features</b> – Need galleries, an admin panel, or email/form integrations? Upgrade to the Signature Service for <b>$7,500</b>, which adds unlimited sections and integrations.</li><li><b>Hosting</b> – Your site lives on Cloudflare Pages and GitHub with <b>$0 /month</b> hosting.</li><li><b>Post‑launch care</b> – You receive <b>90 days of free care</b>. After that you can keep a care plan for <b>$295 /month</b> or <b>$595 /month</b>, and you may cancel anytime.</li></ol>\n<h2>What you receive</h2>\n<ul><li>Full ownership of the site’s code, content, and domain.</li><li>Up to 5 custom‑designed pages (Launch Package).</li><li>Unlimited sections, galleries, admin panel, and integrations (Signature Service).</li><li>Free hosting on Cloudflare Pages and GitHub.</li><li>90 days of free maintenance after launch.</li></ul>\n<h2>FAQ</h2>\n<p><b>Do I pay monthly for hosting?</b> No. Hosting is provided at $0 /month on Cloudflare Pages and GitHub.</p>\n<p><b>Can I cancel the maintenance plan after the free period?</b> Yes. You may cancel any time after the initial 90‑day free care.</p>\n<p><b>How quickly can my site be launched?</b> The Custom Website Launch Package is typically completed in about one week.</p>\n<h2>Next step</h2>\n<p>Start your free homepage remake now and see how a custom small‑business site can work for you.</p>\n<p><a href=\"/free-homepage-remake/\">Begin the free homepage remake</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Do I pay monthly for hosting?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Hosting is provided at $0 /month on Cloudflare Pages and GitHub."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I cancel the maintenance plan after the free period?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. You may cancel any time after the initial 90‑day free care."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How quickly can my site be launched?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The Custom Website Launch Package is typically completed in about one week."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "small business website design"
+ ],
+ "updated": "2026-12-01",
+ "draft_id": "d84a4c63e1",
+ "source": "seo"
+}
