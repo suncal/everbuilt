@@ -1,0 +1,45 @@
+{
+ "path": "/web-design-atlanta/",
+ "title": "Web Design Atlanta",
+ "h1": "Web Design Atlanta",
+ "description": "Yes, Everbuilt Studio builds a custom website you own outright. You get a design, launch, and free hosting on Cloudflare Pages with no monthly fee.",
+ "html": "<h1>Web Design Atlanta</h1>\n<p>Yes, Everbuilt Studio builds a custom website you own outright. You get a design, launch, and free hosting on Cloudflare Pages with no monthly fee.</p>\n<h2>How it works for a small business in Atlanta</h2>\n<ol><li>Request the free homepage remake – no call, no payment details.</li><li>Review the design; if you don’t like it, you keep the mockup.</li><li>Choose a package (Launch, Signature, or Platform) and pay a 50 % deposit.</li><li>We build the site (up to 5 pages for the Launch package) and launch in about a week.</li><li>After launch you receive 90 days of free care; optional ongoing care is $295 / month or $595 / month and can be cancelled anytime.</li></ol>\n<h2>What you get and the cost</h2>\n<ul><li><b>Launch package – $2,950</b>: up to 5 pages, custom design, contact forms, basic SEO, and a week‑long timeline.</li><li><b>Signature package – from $7,500</b>: unlimited sections, galleries, admin panel, spreadsheet events, email and form integrations.</li><li><b>Platform package – from $15 K</b>: web apps, SaaS MVPs, mobile apps.</li><li>Hosting is $0 / month on Cloudflare Pages and GitHub.</li><li>You own the code, content, and domain forever.</li></ul>\n<h2>FAQ</h2>\n<p><b>Do I have to pay a monthly hosting fee?</b> No. Hosting is provided at $0 / month through Cloudflare Pages and GitHub.</p>\n<p><b>What happens after the 90‑day free care period?</b> You can keep the site as is, or add a care plan for $295 / month (basic) or $595 / month (premium). Plans are cancellable at any time.</p>\n<p><b>How quickly can I get a live site?</b> The Launch package is typically completed in about a week from the deposit.</p>\n<p><a href=\"/free-homepage-remake/\">Start your free homepage remake</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Do I have to pay a monthly hosting fee?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Hosting is provided at $0 / month through Cloudflare Pages and GitHub."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What happens after the 90‑day free care period?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You can keep the site as is, or add a care plan for $295 / month (basic) or $595 / month (premium). Plans are cancellable at any time."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How quickly can I get a live site?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The Launch package is typically completed in about a week from the deposit."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "web design atlanta"
+ ],
+ "updated": "2026-12-01",
+ "draft_id": "dd328c3b22",
+ "source": "seo"
+}
