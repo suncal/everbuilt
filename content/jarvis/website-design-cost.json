@@ -1,0 +1,47 @@
+{
+ "path": "/website-design-cost/",
+ "title": "Website Design Cost",
+ "h1": "Website Design Cost",
+ "description": "You want a professional website that you own outright. Everbuilt Studio builds, hosts, and hands over the code, content, and domain. No hidden fees, no",
+ "html": "<h1>Website Design Cost</h1>\n<p>You want a professional website that you own outright. Everbuilt Studio builds, hosts, and hands over the code, content, and domain. No hidden fees, no monthly hosting charges.</p>\n<h2>How it works</h2>\n<ol><li><b>Free homepage remake</b> – Send us your current site. We’ll rebuild the homepage for free. If you don’t like it, you keep the original.</li><li><b>Launch package</b> – $2,950 for up to 5 pages, custom design, contact forms, and basic SEO. Delivery takes about a week.</li><li><b>Signature package</b> – $7,500 for unlimited sections, galleries, an admin panel, spreadsheet‑based events, and email/form integrations.</li><li><b>Platform package</b> – $15 000 for web apps, SaaS MVPs, and mobile apps.</li><li><b>Payment</b> – 50 % deposit, balance at launch.</li><li><b>After launch</b> – 90 days of free care. After that, choose a care plan: $295/month or $595/month, cancel anytime.</li></ol>\n<h2>What you get</h2>\n<ul><li><b>Launch package</b>: $2,950, 5 pages, custom design, contact forms, SEO basics.</li><li><b>Signature package</b>: $7,500, unlimited sections, galleries, admin panel, spreadsheet events, integrations.</li><li><b>Platform package</b>: $15 000 for web apps, SaaS MVPs, mobile apps.</li><li><b>Hosting</b>: $0/month on Cloudflare Pages and GitHub.</li><li><b>Ownership</b>: You own the code, content, and domain.</li><li><b>Downtime</b>: 0 minutes downtime (as shown in our flagship case study).</li><li><b>Care</b>: 90 days free, then $295/month or $595/month.</li></ul>\n<h2>FAQ</h2>\n<p><b>Do I need to pay for hosting?</b> No. Hosting is $0/month on Cloudflare Pages and GitHub.</p>\n<p><b>Can I change the design after launch?</b> Yes. You own the site and can edit the code or content whenever you like.</p>\n<p><b>Who can use your services?</b> Businesses, nonprofits, founders, and individuals worldwide.</p>\n<p><a href=\"https://everbuiltstudio.com/free-homepage-remake/\">Get a free homepage remake now</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Do I need to pay for hosting?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Hosting is $0/month on Cloudflare Pages and GitHub."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I change the design after launch?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. You own the site and can edit the code or content whenever you like."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Who can use your services?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Businesses, nonprofits, founders, and individuals worldwide."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "website design cost",
+  "website design atlanta",
+  "website design for contractors"
+ ],
+ "updated": "2026-12-01",
+ "draft_id": "d7f19abe4d",
+ "source": "seo"
+}
