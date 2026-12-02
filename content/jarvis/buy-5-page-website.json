@@ -1,0 +1,45 @@
+{
+ "path": "/buy-5-page-website/",
+ "title": "Buy a 5‑Page Website",
+ "h1": "Buy a 5‑Page Website",
+ "description": "You can purchase a fully custom 5‑page site for $2,950. The design is yours, the code is yours, and you own the domain.",
+ "html": "<h1>Buy a 5‑Page Website</h1>\n<p>You can purchase a fully custom 5‑page site for <b>$2,950</b>. The design is yours, the code is yours, and you own the domain.</p>\n<h2>How it works for a 5‑page launch</h2>\n<ol><li>Choose the <b>custom‑website‑launch‑package</b> on the site.</li><li>Pay a 50 % deposit.</li><li>We build up to five pages, add contact forms, and set up basic SEO.</li><li>In about a week we launch the site.</li><li>You keep the design if you don’t like it—no payment required.</li></ol>\n<h2>What you get / cost</h2>\n<ul><li>5 pages, custom design</li><li>Contact forms, basic SEO</li><li>Launch in roughly one week</li><li>$2,950 total, 50 % deposit, balance at launch</li><li>90 days of free care after launch</li><li>Optional care plans: $295 / month or $595 / month, cancel anytime</li><li>Hosting is $0 / month on Cloudflare Pages and GitHub</li></ul>\n<h2>FAQ</h2>\n<p><b>Do I need to pay for hosting?</b> No. Hosting is free on Cloudflare Pages and GitHub.</p>\n<p><b>What happens if I don’t like the design?</b> You keep the design and no payment is required.</p>\n<p><b>Can I add more pages later?</b> Yes, you can upgrade to a Signature or Platform package later.</p>\n<p><a href=\"https://everbuiltstudio.com/custom-website-launch-package/\">Start your 5‑page website today</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Do I need to pay for hosting?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Hosting is free on Cloudflare Pages and GitHub."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What happens if I don’t like the design?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You keep the design and no payment is required."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I add more pages later?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, you can upgrade to a Signature or Platform package later."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "buy 5 page website"
+ ],
+ "updated": "2026-12-02",
+ "draft_id": "dbd3944356",
+ "source": "seo"
+}
