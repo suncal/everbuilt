@@ -1,0 +1,45 @@
+{
+ "path": "/cloudflare-pages-hosting-free/",
+ "title": "Cloudflare Pages Hosting Free",
+ "h1": "Cloudflare Pages Hosting Free",
+ "description": "Yes. Everbuilt Studio puts your site on Cloudflare Pages with zero monthly hosting cost. You get the code, content and domain outright, and we handle the",
+ "html": "<h1>Cloudflare Pages Hosting Free</h1>\n<p>Yes. Everbuilt Studio puts your site on Cloudflare Pages with zero monthly hosting cost. You get the code, content and domain outright, and we handle the launch.</p>\n<h2>How a free Cloudflare Pages host works for your new site</h2>\n<ol><li>Choose a package (Launch $2,950, Signature $7,500, or Platform $15K).</li><li>We set up the repository on GitHub and connect it to Cloudflare Pages.</li><li>Your site is built and deployed automatically; no server to manage.</li><li>You receive full ownership of the code, content and domain.</li></ol>\n<h2>What you get and the cost</h2>\n<ul><li><b>Hosting:</b> $0 /month on Cloudflare Pages and GitHub.</li><li><b>Launch package:</b> $2,950 includes up to 5 pages, custom design, contact forms and basic SEO, delivered in about a week.</li><li><b>Signature package:</b> $7,500 adds unlimited sections, galleries, admin panel, spreadsheet events and email/form integrations.</li><li><b>Platform package:</b> $15K for web apps, SaaS MVPs or mobile apps.</li><li><b>Payment:</b> 50 % deposit, balance due at launch.</li><li><b>After‑launch care:</b> 90 days free, then optional plans at $295 / month or $595 / month, cancel anytime.</li></ul>\n<h2>FAQ</h2>\n<p><b>Do I have to pay a monthly hosting fee?</b> No. Hosting is provided at $0 /month through Cloudflare Pages and GitHub.</p>\n<p><b>When do I own the site?</b> You own the site outright at launch – all code, content and the domain are yours.</p>\n<p><b>What if I need support after the free care period?</b> You can add a care plan for $295 / month or $595 / month, and you can cancel at any time.</p>\n<p><a href=\"/free-homepage-remake/\">Start your free Cloudflare Pages hosting setup</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Do I have to pay a monthly hosting fee?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Hosting is provided at $0 /month through Cloudflare Pages and GitHub."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "When do I own the site?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You own the site outright at launch – all code, content and the domain are yours."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What if I need support after the free care period?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You can add a care plan for $295 / month or $595 / month, and you can cancel at any time."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "cloudflare pages hosting free"
+ ],
+ "updated": "2026-12-02",
+ "draft_id": "d4697f1dcd",
+ "source": "seo"
+}
