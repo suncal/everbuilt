@@ -2,8 +2,8 @@
  "path": "/web-designer-atlanta/",
  "title": "Web Designer Atlanta",
  "h1": "Web Designer Atlanta",
- "description": "You can get a custom website with Everbuilt Studio, where you own the site outright, including the code, content, and domain. You can purchase a custom",
- "html": "<h1>Web Designer Atlanta</h1>\n<p>You can get a custom website with Everbuilt Studio, where you own the site outright, including the code, content, and domain. You can purchase a custom website launch package for $2,950, which includes up to 5 pages, custom design, and SEO basics.</p>\n<h2>How it Works for a Custom Website Launch</h2>\n<p>To get started, you pay a 50% deposit, and the balance is due at launch. The launch process takes about a week, and you'll get a custom-designed website with contact forms and SEO basics. You'll also get 90 days of free care after launch, and then you can opt for a care plan at $295/month or $595/month.</p>\n<h2>What You Get and What it Costs</h2>\n<p>The custom website launch package costs $2,950. Hosting is $0/month on Cloudflare Pages and GitHub. Everbuilt Studio also offers the Signature website design service for $7,500, and the Platform service for $15K.</p>\n<h2>FAQ</h2>\n<p><b>What if I don't like the free homepage remake?</b> You can keep the design, and there's no obligation to pay or call us. <b>How long does it take to launch a website?</b> It takes about a week to launch a custom website. <b>Do I have to pay for hosting?</b> No, hosting is $0/month on Cloudflare Pages and GitHub.</p>\n<p>To get started with your custom website, <a href=\"/free-homepage-remake/\">get a free homepage remake</a> on this site.</p>",
+ "description": "You need a website that you own outright. Everbuilt Studio builds it, hands it over, and keeps hosting free on Cloudflare Pages and GitHub.",
+ "html": "<h1>Web Designer Atlanta</h1>\n<p>You need a website that you own outright. Everbuilt Studio builds it, hands it over, and keeps hosting free on Cloudflare Pages and GitHub.</p>\n<h2>How it works for a small business in Atlanta</h2>\n<ol><li>Sign up for a <b>free homepage remake</b> at /​free‑homepage‑remake/.</li><li>If you like the design, we move to the <b>custom‑website‑launch‑package</b> at /custom‑website‑launch‑package/ – up to 5 pages, custom design, contact forms, SEO basics.</li><li>We deliver the site in about a week.</li><li>You own the code, content, and domain.</li><li>After launch you get 90 days of free care.</li><li>When those 90 days end you can choose a care plan at $295/month or $595/month, cancel anytime.</li></ol>\n<h2>What you get / costs</h2>\n<ul><li><b>Launch package</b>: $2,950, 5 pages, custom design, contact forms, SEO basics.</li><li><b>Signature service</b>: $7,500, unlimited sections, galleries, admin panel, spreadsheet events, email and form integrations.</li><li><b>Platform</b>: $15 K for web apps, SaaS MVPs, mobile apps.</li><li>50 % deposit, balance at launch.</li><li>90 days of free care after launch.</li><li>Optional care plans: $295/month or $595/month, cancel any time.</li><li>Hosting: $0/month on Cloudflare Pages and GitHub.</li><li>You own the site outright.</li></ul>\n<h2>FAQ</h2>\n<p><b>Do I need to pay for hosting?</b> No. Hosting is free on Cloudflare Pages and GitHub.</p>\n<p><b>How long does a custom launch take?</b> About one week from design approval to launch.</p>\n<p><b>What happens after the 90‑day free care period?</b> You can choose a care plan at $295/month or $595/month, or cancel with no penalty.</p>\n<p><a href=\"https://everbuiltstudio.com/custom-website-launch-package/\">Get your custom Atlanta website today</a></p>",
  "ld": [
   {
    "@context": "https://schema.org",
@@ -11,26 +11,26 @@
    "mainEntity": [
     {
      "@type": "Question",
-     "name": "What if I don't like the free homepage remake?",
+     "name": "Do I need to pay for hosting?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "You can keep the design, and there's no obligation to pay or call us."
+      "text": "No. Hosting is free on Cloudflare Pages and GitHub."
      }
     },
     {
      "@type": "Question",
-     "name": "How long does it take to launch a website?",
+     "name": "How long does a custom launch take?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "It takes about a week to launch a custom website."
+      "text": "About one week from design approval to launch."
      }
     },
     {
      "@type": "Question",
-     "name": "Do I have to pay for hosting?",
+     "name": "What happens after the 90‑day free care period?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "No, hosting is $0/month on Cloudflare Pages and GitHub."
+      "text": "You can choose a care plan at $295/month or $595/month, or cancel with no penalty."
      }
     }
    ]
@@ -39,7 +39,7 @@
  "keywords": [
   "web designer atlanta"
  ],
- "updated": "2026-10-27",
+ "updated": "2026-12-02",
  "draft_id": "d86bcb831e",
  "source": "seo"
 }
