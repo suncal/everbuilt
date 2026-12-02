@@ -1,0 +1,45 @@
+{
+ "path": "/one-time-payment-website/",
+ "title": "One‑time payment website",
+ "h1": "One‑time payment website",
+ "description": "You can own a fully functional website for a single payment. The site, its code, content, and domain stay yours after launch.",
+ "html": "<h1>One‑time payment website</h1>\n<p>You can own a fully functional website for a single payment. The site, its code, content, and domain stay yours after launch.</p>\n<h2>How it works for a new business website</h2>\n<ol><li>Pick a package: Launch $2,950, Signature $7,500, or Platform $15 K.</li><li>Pay a 50 % deposit.</li><li>We design and develop the site.</li><li>You receive the finished site (up to 5 pages for Launch, unlimited sections for Signature) in about a week.</li><li>After 90 days of free care you may add a monthly support plan or cancel at any time.</li></ol>\n<h2>What you get and the costs</h2>\n<ul><li><b>Launch package – $2,950</b>: custom design, up to 5 pages, contact forms, basic SEO, and Cloudflare Pages hosting at $0/month.</li><li><b>Signature package – from $7,500</b>: unlimited sections, galleries, admin panel, spreadsheet‑driven events, email and form integrations.</li><li><b>Platform package – from $15 K</b>: web apps, SaaS MVPs, mobile apps.</li><li>All packages give you ownership of code, content, and domain.</li><li>90 days of free care after launch; optional care plans at $295/month or $595/month, cancel any time.</li><li>Hosting is always $0/month on Cloudflare Pages and GitHub.</li></ul>\n<h2>FAQ</h2>\n<p><b>Do I have to pay a monthly hosting fee?</b> No. Hosting is free on Cloudflare Pages and GitHub.</p>\n<p><b>What happens if I don’t like the free homepage remake?</b> You keep the design at no charge and can proceed with any paid package.</p>\n<p><b>When will my site be live?</b> The Launch package is typically delivered in about a week; larger packages may take a bit longer but are still scoped to a short timeline.</p>\n<p><a href=\"/custom-website-launch-package/\">Start your one‑time payment website now</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Do I have to pay a monthly hosting fee?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Hosting is free on Cloudflare Pages and GitHub."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What happens if I don’t like the free homepage remake?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You keep the design at no charge and can proceed with any paid package."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "When will my site be live?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The Launch package is typically delivered in about a week; larger packages may take a bit longer but are still scoped to a short timeline."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "one time payment website"
+ ],
+ "updated": "2026-12-02",
+ "draft_id": "db19042621",
+ "source": "seo"
+}
