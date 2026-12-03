@@ -1,0 +1,45 @@
+{
+ "path": "/custom-website-launch-price/",
+ "title": "Custom Website Launch Price",
+ "h1": "Custom Website Launch Price",
+ "description": "You can launch a custom website for $2,950. The package gives you up to five pages, a unique design, contact forms, and basic SEO. You own the code,",
+ "html": "<h1>Custom Website Launch Price</h1>\n<p>You can launch a custom website for <b>$2,950</b>. The package gives you up to five pages, a unique design, contact forms, and basic SEO. You own the code, content, and domain.</p>\n<h2>How the $2,950 Launch Works</h2>\n<ol><li><b>Free homepage remake</b> – Try a new design without any cost or payment details. Keep the original if you prefer.</li><li><b>Design &amp; build</b> – We create a custom layout for up to five pages.</li><li><b>Launch</b> – Your site goes live in about a week.</li><li><b>Post‑launch care</b> – Receive 90 days of free support.</li></ol>\n<h2>What You Get and Costs</h2>\n<ul><li><b>Up to 5 pages</b> with custom design.</li><li><b>Contact forms</b> and basic SEO.</li><li><b>Hosting</b> is free on Cloudflare Pages and GitHub – $0/month.</li><li><b>Ownership</b> – you own the site outright.</li><li><b>Post‑launch care</b> – 90 days free; optional plans at $295/month or $595/month, cancel anytime.</li><li><b>Deposit</b> – 50% upfront; balance due at launch.</li></ul>\n<h2>FAQ</h2>\n<p><b>Question?</b> How long does the launch take? <b>Answer:</b> About one week from start to launch.</p>\n<p><b>Question?</b> Do I need to pay monthly for hosting? <b>Answer:</b> No. Hosting is $0/month on Cloudflare Pages and GitHub.</p>\n<p><b>Question?</b> What if I want more than five pages? <b>Answer:</b> Upgrade to the Signature service at $7,500 for unlimited sections, galleries, and admin features.</p>\n<p>Ready to start? <a href=\"/custom-website-launch-price/\">Get your custom website launch price details here</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Question?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "How long does the launch take?"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Answer:** About one week from start to launch.\n\n**Question?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Do I need to pay monthly for hosting?"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Answer:** No. Hosting is $0/month on Cloudflare Pages and GitHub.\n\n**Question?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "What if I want more than five pages?"
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "custom website launch price"
+ ],
+ "updated": "2026-12-03",
+ "draft_id": "d2fb64ff49",
+ "source": "seo"
+}
