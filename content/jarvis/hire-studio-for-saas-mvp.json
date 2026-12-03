@@ -1,0 +1,45 @@
+{
+ "path": "/hire-studio-for-saas-mvp/",
+ "title": "Hire Studio for SaaS MVP",
+ "h1": "Hire Studio for SaaS MVP",
+ "description": "Everbuilt Studio builds SaaS minimum‑viable products that you own completely—code, content, and domain. You define the scope, we create a working web or",
+ "html": "<h1>Hire Studio for SaaS MVP</h1>\n<p>Everbuilt Studio builds SaaS minimum‑viable products that you own completely—code, content, and domain. You define the scope, we create a working web or mobile app, and you pay the agreed fee.</p>\n<h2>How it works for a SaaS MVP</h2>\n<ol><li><b>Define the MVP</b> – Fill out a brief with the features you need (user accounts, dashboard, payment integration, etc.).</li><li><b>Deposit</b> – Pay 50 % of the $15 K platform fee to start the project.</li><li><b>Build</b> – Our remote‑first team creates the app, sets up the database, and adds email or spreadsheet integrations as required.</li><li><b>Review &amp; Launch</b> – You test the product, request final tweaks, and we launch the MVP.</li><li><b>Own it</b> – After launch you receive all source code, assets, and the domain, with full control to host or extend it.</li></ol>\n<h2>What you get and the cost</h2>\n<ul><li><b>Platform package</b> – Web apps, SaaS MVPs, or mobile apps for a flat $15 K fee.</li><li><b>Payment schedule</b> – 50 % deposit, balance due at launch.</li><li><b>Free care</b> – 90 days of post‑launch support included.</li><li><b>Optional care plans</b> – $295 / month or $595 / month after the free period; cancel anytime.</li><li><b>Zero hosting fees</b> – Your site runs on Cloudflare Pages and GitHub at $0 / month.</li></ul>\n<h2>FAQ</h2>\n<p><b>What does “own the site outright” mean?</b> You receive all source files, the domain, and the right to host or modify the MVP anywhere you choose.</p>\n<p><b>Can I add more features after launch?</b> Yes. After the 90‑day free care period you can keep the app updated through a care plan or a separate project quote.</p>\n<p><b>How long does the MVP take to launch?</b> The timeline depends on the feature set and your feedback during review.</p>\n<p><b>How quickly will you respond to questions?</b> We reply within one business day.</p>\n<p><b>Do I need to host the MVP myself?</b> Hosting is provided at $0 / month on Cloudflare Pages and GitHub, but you can move it later if you wish.</p>\n<p><b>What support is available after launch?</b> 90 days of free care are included. After that you can choose a care plan at $295 / month or $595 / month, cancelable at any time.</p>\n<p>Ready to start your SaaS MVP? <b><a href=\"/custom-website-launch-package/\">Begin the project here</a></b>.</p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What does “own the site outright” mean?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You receive all source files, the domain, and the right to host or modify the MVP anywhere you choose."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I add more features after launch?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. After the 90‑day free care period you can keep the app updated through a care plan or a separate project quote."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How long does the MVP take to launch?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The timeline depends on the feature set and your feedback during review."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "hire studio for saas mvp"
+ ],
+ "updated": "2026-12-03",
+ "draft_id": "d25ba2e4b4",
+ "source": "seo"
+}
