@@ -1,0 +1,45 @@
+{
+ "path": "/purchase-unlimited-site-sections/",
+ "title": "Purchase Unlimited Site Sections",
+ "h1": "Purchase Unlimited Site Sections",
+ "description": "You can buy a website with unlimited sections, galleries, and an admin panel for just $7,500. The site is yours outright—code, content, and domain.",
+ "html": "<h1>Purchase Unlimited Site Sections</h1>\n<p>You can buy a website with unlimited sections, galleries, and an admin panel for just $7,500. The site is yours outright—code, content, and domain.</p>\n<h2>How it works for a small business</h2>\n<ol><li>Choose the <b>Signature Website Design Service</b> on our site.</li><li>We build you an unlimited‑section site in about a week.</li><li>You pay 50 % upfront, the rest at launch.</li><li>After launch you get 90 days of free care, then optional plans at $295 or $595 per month.</li></ol>\n<h2>What you get / costs</h2>\n<ul><li>Unlimited sections, galleries, admin panel, spreadsheet events.</li><li>Email and form integrations.</li><li>90 days of free care after launch.</li><li>Optional care plans: $295/month or $595/month.</li><li>50 % deposit, balance at launch.</li></ul>\n<h2>FAQ</h2>\n<p><b>Question?</b> How long does the build take? <b>Answer:</b> About a week from start to launch.</p>\n<p><b>Question?</b> Do I have to pay for hosting? <b>Answer:</b> No. Hosting is $0/month on Cloudflare Pages and GitHub.</p>\n<p><b>Question?</b> Can I change the design after launch? <b>Answer:</b> Yes. You own the code and content, so you can modify it anytime.</p>\n<p><a href=\"https://everbuiltstudio.com/purchase-unlimited-site-sections/\">Get started with unlimited site sections</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Question?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "How long does the build take?"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Answer:** About a week from start to launch.\n\n**Question?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Do I have to pay for hosting?"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Answer:** No. Hosting is $0/month on Cloudflare Pages and GitHub.\n\n**Question?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Can I change the design after launch?"
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "purchase unlimited site sections"
+ ],
+ "updated": "2026-12-04",
+ "draft_id": "dfc7d4ce58",
+ "source": "seo"
+}
