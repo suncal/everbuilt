@@ -1,0 +1,45 @@
+{
+ "path": "/free-90-day-post-launch-support/",
+ "title": "Free 90‑Day Post‑Launch Support",
+ "h1": "Free 90‑Day Post‑Launch Support",
+ "description": "Yes. After your site goes live you get 90 days of free care from Everbuilt Studio. Use the time to ask questions, tweak content, and make sure everything",
+ "html": "<h1>Free 90‑Day Post‑Launch Support</h1>\n<p>Yes. After your site goes live you get 90 days of free care from Everbuilt Studio. Use the time to ask questions, tweak content, and make sure everything runs as you expect.</p>\n<h2>How it works for a new launch</h2>\n<ol><li>Choose a launch package (e.g., the $2,950 Launch or the $7,500 Signature).</li><li>Pay a 50 % deposit; the balance is due at launch.</li><li>Everbuilt builds your site (up to 5 pages for Launch, unlimited sections for Signature) and publishes it on Cloudflare Pages with $0/month hosting.</li><li>When the site is live, the 90‑day free support period starts automatically.</li><li>Contact the studio within one business day for any issue; they’ll handle updates, minor fixes, and basic SEO tweaks at no extra charge.</li></ol>\n<h2>What you get, cost and limits</h2>\n<ul><li><b>Launch package</b> – $2,950, includes custom design, contact forms, SEO basics, and up to 5 pages.</li><li><b>Signature package</b> – $7,500, adds unlimited sections, galleries, admin panel, spreadsheet events, and email/form integrations.</li><li><b>Free support</b> – 90 days after launch, covering bug fixes, content updates, and minor adjustments.</li><li><b>After 90 days</b> – optional care plans at $295 / month or $595 / month, cancel any time.</li><li><b>Hosting</b> – $0/month on Cloudflare Pages and GitHub; you own the code, content, and domain outright.</li></ul>\n<h2>FAQ</h2>\n<p><b>What does “free 90‑day post‑launch support” include?</b> It covers bug fixes, small content changes, and basic SEO tweaks for the first three months after launch. No extra fees are charged during this period.</p>\n<p><b>Do I have to sign a long‑term contract for the support?</b> No. The free support ends after 90 days. After that you may continue with a month‑to‑month care plan or let the site run on its own.</p>\n<p><b>What if I need more than the included changes?</b> Any work beyond the free scope can be added to a care plan or billed separately. You control what you pay for.</p>\n<p><b>When does the support period start?</b> It begins the day your site is launched and publicly accessible.</p>\n<p>Ready to start a launch and lock in 90 days of free support? <a href=\"/custom-website-launch-package/\">Start a custom website launch</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What does “free 90‑day post‑launch support” include?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It covers bug fixes, small content changes, and basic SEO tweaks for the first three months after launch. No extra fees are charged during this period."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I have to sign a long‑term contract for the support?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. The free support ends after 90 days. After that you may continue with a month‑to‑month care plan or let the site run on its own."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What if I need more than the included changes?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Any work beyond the free scope can be added to a care plan or billed separately. You control what you pay for."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "free 90 day post‑launch support"
+ ],
+ "updated": "2026-12-05",
+ "draft_id": "d30021c6b3",
+ "source": "seo"
+}
