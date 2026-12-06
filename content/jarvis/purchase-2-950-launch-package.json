@@ -1,0 +1,45 @@
+{
+ "path": "/purchase-2-950-launch-package/",
+ "title": "Purchase $2,950 Launch Package",
+ "h1": "Purchase $2,950 Launch Package",
+ "description": "You can launch a custom website with up to 5 pages, contact forms, and basic SEO for a one‑time fee of $2,950. The site is built on Cloudflare Pages, so",
+ "html": "<h1>Purchase $2,950 Launch Package</h1>\n<p>You can launch a custom website with up to 5 pages, contact forms, and basic SEO for a one‑time fee of $2,950. The site is built on Cloudflare Pages, so hosting costs $0/month, and you own all code, content, and the domain.</p>\n<h2>How the process works</h2>\n<ol><li>Request the free homepage remake at <b>/free‑homepage‑remake/</b>. No call, no payment details.</li><li>If you like the design, approve it; otherwise you keep the mockup at no cost.</li><li>Pay a 50 % deposit.</li><li>We build the site on Cloudflare Pages.</li><li>After launch, you receive 90 days of free care. Optional ongoing care starts at $295/month or $595/month, cancel anytime.</li></ol>\n<h2>What you receive</h2>\n<ul><li>Up to <b>5 pages</b> with a custom design.</li><li>Contact forms and basic SEO setup.</li><li>Full ownership of code, content, and domain.</li><li>Hosting at <b>$0/month</b> via Cloudflare Pages and GitHub.</li><li>One‑time fee <b>$2,950</b> (50 % deposit, balance due at launch).</li><li><b>90 days</b> of free post‑launch support; care plans available at <b>$295/month</b> or <b>$595/month</b>.</li></ul>\n<h2>FAQ</h2>\n<p><b>What happens after the 90‑day free care period?</b> You can keep the site as is, or add a care plan for regular updates and support at $295 or $595 per month.</p>\n<p><b>Do I need to sign a long‑term contract?</b> No. You pay the launch fee once, own the site outright, and any care plan can be cancelled at any time.</p>\n<p><b>Can I see an example of a similar project?</b> Yes. View the flagship case study <b>/work/us250.html</b> to see a $7,500 site with 2,100+ photos, 78 GB of media and zero downtime.</p>\n<h2>Next step</h2>\n<p>Ready to launch? Click <b><a href=\"/custom-website-launch-package/\">Start your $2,950 launch package now</a></b>.</p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What happens after the 90‑day free care period?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You can keep the site as is, or add a care plan for regular updates and support at $295 or $595 per month."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need to sign a long‑term contract?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. You pay the launch fee once, own the site outright, and any care plan can be cancelled at any time."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I see an example of a similar project?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. View the flagship case study **/work/us250.html** to see a $7,500 site with 2,100+ photos, 78 GB of media and zero downtime."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "purchase $2,950 launch package"
+ ],
+ "updated": "2026-12-06",
+ "draft_id": "d7ab167ff4",
+ "source": "seo"
+}
