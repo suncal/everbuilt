@@ -1,0 +1,45 @@
+{
+ "path": "/remote-first-web-studio-hire/",
+ "title": "Remote First Web Studio Hire",
+ "h1": "Remote First Web Studio Hire",
+ "description": "Yes, you can hire a remote‑first web studio that builds your site and lets you own everything—code, content, and domain. Use the services on this site to",
+ "html": "<h1>Remote First Web Studio Hire</h1>\n<p>Yes, you can hire a remote‑first web studio that builds your site and lets you own everything—code, content, and domain. Use the services on this site to get a custom site, launch it, and keep it forever with $0 monthly hosting.</p>\n<h2>How it works for a small business launch</h2>\n<ol><li>Choose the <b>Launch</b> package ($2,950) – up to 5 pages, custom design, contact forms, basic SEO.</li><li>Pay a 50 % deposit; the balance is due at launch.</li><li>Receive a live site in about a week, hosted on Cloudflare Pages and GitHub at $0/month.</li><li>Get 90 days of free care; after that you can add a care plan for $295 / month or $595 / month and cancel anytime.</li></ol>\n<h2>What you get and the costs</h2>\n<ul><li><b>Launch package</b> – $2,950, includes up to 5 pages, custom design, contact forms, SEO basics.</li><li><b>Signature package</b> – from $7,500, unlimited sections, galleries, admin panel, spreadsheet events, email/form integrations.</li><li><b>Platform package</b> – from $15 K for web apps, SaaS MVPs, mobile apps.</li><li>Hosting is $0/month on Cloudflare Pages and GitHub.</li><li>90 days of free post‑launch care; optional care plans $295/month or $595/month.</li></ul>\n<h2>FAQ</h2>\n<p><b>Do I own the website after launch?</b> Yes. You receive full ownership of the code, content, and domain.</p>\n<p><b>What if I don’t like the design after the free homepage remake?</b> You keep the design at no cost and can proceed with any paid package later.</p>\n<p><b>How quickly can my site be live?</b> The Launch package typically delivers a live site within about a week.</p>\n<p><a href=\"/free-homepage-remake/\">Start with a free homepage remake</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Do I own the website after launch?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. You receive full ownership of the code, content, and domain."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What if I don’t like the design after the free homepage remake?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You keep the design at no cost and can proceed with any paid package later."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How quickly can my site be live?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The Launch package typically delivers a live site within about a week."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "remote first web studio hire"
+ ],
+ "updated": "2026-12-06",
+ "draft_id": "d93ad8c24e",
+ "source": "seo"
+}
