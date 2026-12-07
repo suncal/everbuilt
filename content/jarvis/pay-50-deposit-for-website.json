@@ -1,0 +1,45 @@
+{
+ "path": "/pay-50-deposit-for-website/",
+ "title": "Pay 50% Deposit for a Website",
+ "h1": "Pay 50% Deposit for a Website",
+ "description": "You can begin a custom site with a 50 % deposit and pay the rest when the launch is ready. Below are the steps, what you receive, and the costs.",
+ "html": "<h1>Pay 50% Deposit for a Website</h1>\n<p>You can begin a custom site with a 50 % deposit and pay the rest when the launch is ready. Below are the steps, what you receive, and the costs.</p>\n<h2>How it works for a new website</h2>\n<ol><li>Choose a package – the Launch package ($2,950) or the Signature package ($7,500).</li><li>Pay 50 % of the quoted price as a deposit.</li><li>Everbuilt Studio designs and builds your site (up to 5 pages for Launch, unlimited sections for Signature).</li><li>When the site is ready to go live, you pay the remaining balance.</li><li>The site launches on Cloudflare Pages with $0/month hosting and you own all code, content, and the domain.</li></ol>\n<h2>What you get and the costs</h2>\n<ul><li><b>Launch package</b> – $2,950 total, includes custom design, contact forms, basic SEO, and up to 5 pages.</li><li><b>Signature package</b> – starts at $7,500 total, adds unlimited sections, galleries, an admin panel, spreadsheet‑driven events, and email/form integrations.</li><li>50 % deposit required up front; balance due at launch.</li><li>90 days of free post‑launch care; optional care plans are $295/month or $595/month and can be cancelled any time.</li><li>Hosting is $0/month on Cloudflare Pages and GitHub.</li><li>You keep full ownership of the site, code, and domain.</li></ul>\n<h2>FAQ</h2>\n<p><b>What does the 50 % deposit cover?</b> It secures your project slot and funds the initial design and development work. The remaining balance is billed when the site is ready to launch.</p>\n<p><b>When do I pay the final balance?</b> You pay the remaining amount at the point the site is ready to go live.</p>\n<p><b>What if I need changes after launch?</b> You have 90 days of free care for minor tweaks. After that you can add a care plan for $295/month or $595/month, or request a one‑time change at the standard rate.</p>\n<p><b>How quickly will you respond?</b> Everbuilt Studio replies within one business day.</p>\n<p>Ready to start? <b><a href=\"/custom-website-launch-package/\">Pay your 50 % deposit and begin your website project</a></b>.</p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What does the 50 % deposit cover?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It secures your project slot and funds the initial design and development work. The remaining balance is billed when the site is ready to launch."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "When do I pay the final balance?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You pay the remaining amount at the point the site is ready to go live."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What if I need changes after launch?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You have 90 days of free care for minor tweaks. After that you can add a care plan for $295/month or $595/month, or request a one‑time change at the standard rate."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "pay 50% deposit for website"
+ ],
+ "updated": "2026-12-07",
+ "draft_id": "dcee52cff0",
+ "source": "seo"
+}
