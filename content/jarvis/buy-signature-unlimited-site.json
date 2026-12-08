@@ -1,0 +1,45 @@
+{
+ "path": "/buy-signature-unlimited-site/",
+ "title": "Buy a Signature Unlimited Site",
+ "h1": "Buy a Signature Unlimited Site",
+ "description": "You can purchase a fully custom website with unlimited sections, galleries, an admin panel, and integrations for $7,500. You own the code, content, and",
+ "html": "<h1>Buy a Signature Unlimited Site</h1>\n<p>You can purchase a fully custom website with unlimited sections, galleries, an admin panel, and integrations for $7,500. You own the code, content, and domain outright.</p>\n<h2>How it works for a business owner</h2>\n<ol><li><b>Book a call</b> – we discuss your vision and requirements.</li><li><b>Design phase</b> – we create a custom layout and get your approval.</li><li><b>Development</b> – we build the site, add galleries, forms, and integrations.</li><li><b>Launch</b> – your site goes live in about a week.</li><li><b>Care</b> – you receive 90 days of free maintenance, then optional plans at $295 or $595 per month.</li></ol>\n<h2>What you get</h2>\n<ul><li>Unlimited sections and galleries</li><li>Admin panel for easy content updates</li><li>Spreadsheet‑based event scheduling</li><li>Email and form integrations</li><li>50 % deposit, balance due at launch</li><li>90 days of free care after launch</li><li>0 minutes downtime (as shown in our us250tour.com case study)</li></ul>\n<h2>FAQ</h2>\n<p><b>What does “unlimited sections” mean?</b> It means you can add as many pages or content blocks as you need without extra cost.</p>\n<p><b>Do I have to pay monthly hosting fees?</b> No. Hosting is $0/month on Cloudflare Pages and GitHub.</p>\n<p><b>Can I change the design after launch?</b> Yes. The admin panel lets you update content and layout whenever you like.</p>\n<p><a href=\"https://everbuiltstudio.com/buy-signature-unlimited-site/\">Buy your Signature Unlimited Site now</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What does “unlimited sections” mean?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It means you can add as many pages or content blocks as you need without extra cost."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I have to pay monthly hosting fees?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Hosting is $0/month on Cloudflare Pages and GitHub."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I change the design after launch?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. The admin panel lets you update content and layout whenever you like."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "buy signature unlimited site"
+ ],
+ "updated": "2026-12-08",
+ "draft_id": "d75cf364d3",
+ "source": "seo"
+}
