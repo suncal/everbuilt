@@ -1,0 +1,45 @@
+{
+ "path": "/subscribe-595-monthly-care/",
+ "title": "Subscribe $595 Monthly Care",
+ "h1": "Subscribe $595 Monthly Care",
+ "description": "If you want ongoing maintenance for your site, the $595 monthly care plan keeps it secure, fast, and up‑to‑date. You pay $595 each month and receive full",
+ "html": "<h1>Subscribe $595 Monthly Care</h1>\n<p>If you want ongoing maintenance for your site, the $595 monthly care plan keeps it secure, fast, and up‑to‑date. You pay $595 each month and receive full backups, security scans, performance checks, updates, and priority support.</p>\n<h2>What the $595 Monthly Care Includes</h2>\n<ul><li><b>Backups</b> of all site content and data.</li><li><b>Security scans</b> to spot vulnerabilities.</li><li><b>Performance monitoring</b> and optimizations.</li><li><b>Updates</b> to any platform components.</li><li><b>Priority support</b> with a response within one business day.</li></ul>\n<p>Hosting remains free at $0/month on Cloudflare Pages and GitHub.</p>\n<h2>How to Get Started</h2>\n<ol><li>Sign up on the <b>Subscribe $595 Monthly Care</b> page.</li><li>We install the care package on your Cloudflare Pages site.</li><li>Each month we run the full set of maintenance tasks.</li><li>If anything needs attention, we fix it within one business day.</li></ol>\n<h2>Cancellation and Flexibility</h2>\n<ul><li>Cancel anytime; there is no lock‑in.</li><li>Switch to the $295/month plan or any other service at any time.</li><li>After the initial 90 days of free care, the monthly plan continues automatically unless you cancel.</li></ul>\n<h2>FAQ</h2>\n<p><b>What does the $595/month fee cover?</b> Backups, security scans, performance monitoring, updates, and priority support.</p>\n<p><b>Can I cancel the plan?</b> Yes, you can cancel at any time.</p>\n<p><b>Does the plan include hosting?</b> Hosting remains $0/month on Cloudflare Pages and GitHub.</p>\n<p><a href=\"https://everbuiltstudio.com/subscribe-595-monthly-care/\">Subscribe to $595 Monthly Care now</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What does the $595/month fee cover?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Backups, security scans, performance monitoring, updates, and priority support."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I cancel the plan?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, you can cancel at any time."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does the plan include hosting?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Hosting remains $0/month on Cloudflare Pages and GitHub."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "subscribe $595 monthly care"
+ ],
+ "updated": "2026-12-08",
+ "draft_id": "d0eb7325f2",
+ "source": "seo"
+}
