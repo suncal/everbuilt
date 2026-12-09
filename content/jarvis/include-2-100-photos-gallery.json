@@ -1,0 +1,45 @@
+{
+ "path": "/include-2-100-photos-gallery/",
+ "title": "Include 2,100+ Photos Gallery on Your Site",
+ "h1": "Include 2,100+ Photos Gallery on Your Site",
+ "description": "You can add a gallery that holds up to 2,100 photos to your website. Everbuilt Studio builds the gallery, uploads the images, and gives you full ownership",
+ "html": "<h1>Include 2,100+ Photos Gallery on Your Site</h1>\n<p>You can add a gallery that holds up to 2,100 photos to your website. Everbuilt Studio builds the gallery, uploads the images, and gives you full ownership of the code and content.</p>\n<h2>How It Works</h2>\n<ol><li><b>Submit the photo list</b> – Send us the URLs or files for up to 2,100 images.</li><li><b>Design the layout</b> – We choose a grid or carousel that fits your brand.</li><li><b>Upload and test</b> – All photos are uploaded to a 78 GB storage bucket and tested for speed.</li><li><b>Publish</b> – The gallery is added to your site, fully responsive and SEO‑ready.</li><li><b>Review</b> – You can view the gallery live and request minor tweaks before final launch.</li></ol>\n<h2>What You Get</h2>\n<ul><li><b>Photo capacity</b> – Up to 2,100 images. Adding more requires a new project or an additional cost.</li><li><b>Storage</b> – 78 GB allocated for the gallery.</li><li><b>Zero downtime</b> – 0 minutes of downtime reported for the flagship case study.</li><li><b>Full ownership</b> – You own the code, content, and domain.</li><li><b>Launch fee</b> – $7,500 for the Signature website design service that includes the gallery.</li><li><b>Payment terms</b> – 50 % deposit, balance at launch.</li><li><b>Post‑launch care</b> – 90 days free; optional plans at $295/month or $595/month.</li></ul>\n<h2>FAQ</h2>\n<p><b>Do I need to pay for hosting?</b> No. Hosting is $0/month on Cloudflare Pages and GitHub.</p>\n<p><b>What happens after the 90 days of free care?</b> You can cancel or choose a care plan at $295/month or $595/month, any time.</p>\n<p><b>Can I add more photos later?</b> Adding more than 2,100 photos requires a new project or an additional cost.</p>\n<p><a href=\"https://everbuiltstudio.com/signature-website-design-service/\">Get Started with Your 2,100+ Photo Gallery</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Do I need to pay for hosting?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Hosting is $0/month on Cloudflare Pages and GitHub."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What happens after the 90 days of free care?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You can cancel or choose a care plan at $295/month or $595/month, any time."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I add more photos later?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Adding more than 2,100 photos requires a new project or an additional cost."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "include 2,100+ photos gallery"
+ ],
+ "updated": "2026-12-09",
+ "draft_id": "dbdcf5277d",
+ "source": "seo"
+}
