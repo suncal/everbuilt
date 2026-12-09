@@ -1,0 +1,45 @@
+{
+ "path": "/ensure-0-minutes-downtime/",
+ "title": "Ensure 0 Minutes Downtime for Your New Site",
+ "h1": "Ensure 0 Minutes Downtime for Your New Site",
+ "description": "You can launch a new site with zero minutes of downtime. Everbuilt Studio deploys instantly on Cloudflare Pages and GitHub, so the switch to the new",
+ "html": "<h1>Ensure 0 Minutes Downtime for Your New Site</h1>\n<p>You can launch a new site with zero minutes of downtime. Everbuilt Studio deploys instantly on Cloudflare Pages and GitHub, so the switch to the new version is immediate.</p>\n<h2>How the Zero‑Downtime Launch Works</h2>\n<ol><li>Choose the <b>Launch package</b> ($2,950). It includes up to 5 pages, a custom design, contact forms, and basic SEO.</li><li>We build the site on GitHub and deploy it to Cloudflare Pages. The platform gives a global CDN and instant roll‑backs.</li><li>When the new version is ready, we point your domain to the new deployment. Cloudflare’s edge network serves the site immediately, so visitors never see a break.</li><li>You receive the live site, full ownership of the code, and 90 days of free care.</li></ol>\n<h2>What You Get and the Costs</h2>\n<ul><li><b>Launch package</b> – $2,950 total. 50 % deposit, balance due at launch.</li><li>Up to <b>5 pages</b> with a custom design, contact forms, and SEO basics.</li><li><b>Hosting</b> – $0 /month on Cloudflare Pages and GitHub.</li><li><b>Zero downtime</b> – guaranteed by the platform; the case study us250tour.com ran with <b>0 minutes downtime</b>.</li><li>After the free 90‑day care period you can add optional care plans at <b>$295/month</b> or <b>$595/month</b>, cancel anytime.</li></ul>\n<h2>FAQ</h2>\n<p><b>Will I have any monthly hosting fees?</b> No. Hosting is provided through Cloudflare Pages at $0 /month.</p>\n<p><b>Do I own the website after launch?</b> Yes. You own the code, content, and domain outright.</p>\n<p><b>What if I need changes after launch?</b> You have 90 days of free care included. After that you can keep the site yourself or add a care plan for ongoing updates.</p>\n<h2>Next Step</h2>\n<p><a href=\"/custom-website-launch-package/\">Start your zero‑downtime launch now</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Will I have any monthly hosting fees?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Hosting is provided through Cloudflare Pages at $0 /month."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I own the website after launch?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. You own the code, content, and domain outright."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What if I need changes after launch?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You have 90 days of free care included. After that you can keep the site yourself or add a care plan for ongoing updates."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "ensure 0 minutes downtime"
+ ],
+ "updated": "2026-12-09",
+ "draft_id": "dabe19be41",
+ "source": "seo"
+}
