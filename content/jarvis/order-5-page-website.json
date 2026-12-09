@@ -1,0 +1,45 @@
+{
+ "path": "/order-5-page-website/",
+ "title": "Order a 5‑Page Website",
+ "h1": "Order a 5‑Page Website",
+ "description": "You can order a custom 5‑page site, own the code, content and domain, and launch it for a one‑time fee. The site is hosted for free on Cloudflare Pages",
+ "html": "<h1>Order a 5‑Page Website</h1>\n<p>You can order a custom 5‑page site, own the code, content and domain, and launch it for a one‑time fee. The site is hosted for free on Cloudflare Pages and GitHub, and you keep full ownership after launch.</p>\n<h2>How the launch works</h2>\n<ol><li>Select the <b>Launch</b> package on the order page.</li><li>Pay a 50 % deposit; the remaining balance is due when the site is ready.</li><li>Everbuilt Studio designs up to five pages, adds contact forms and basic SEO, and publishes the site on Cloudflare Pages (free hosting).</li><li>You receive the finished site and full ownership.</li></ol>\n<h2>What you get</h2>\n<ul><li>Custom design for up to <b>5 pages</b></li><li>Contact forms and basic SEO</li><li>Free hosting at <b>$0 / month</b> on Cloudflare Pages and GitHub</li><li>90 days of free post‑launch care</li><li>Optional care plans after 90 days at <b>$295 / month</b> or <b>$595 / month</b>, cancel anytime</li><li>One‑time price of <b>$2,950</b> (50 % deposit, balance at launch)</li></ul>\n<h2>FAQ</h2>\n<p><b>Do I own the website after launch?</b> Yes. You receive all code, content and the domain. There are no mandatory ongoing fees, only optional care plans if you want continued support.</p>\n<p><b>Can I add more pages later?</b> You can upgrade to a <b>Signature</b> or <b>Platform</b> service, which provides unlimited sections, galleries, admin panels and additional integrations.</p>\n<p><b>How long does the build take?</b> The Launch package is typically completed in about a week.</p>\n<h2>Next step</h2>\n<p>Ready to start? <a href=\"/custom-website-launch-package/\">Order your 5‑page website now</a>.</p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Do I own the website after launch?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. You receive all code, content and the domain. There are no mandatory ongoing fees, only optional care plans if you want continued support."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I add more pages later?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You can upgrade to a **Signature** or **Platform** service, which provides unlimited sections, galleries, admin panels and additional integrations."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How long does the build take?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The Launch package is typically completed in about a week."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "order 5 page website"
+ ],
+ "updated": "2026-12-09",
+ "draft_id": "dee9686781",
+ "source": "seo"
+}
