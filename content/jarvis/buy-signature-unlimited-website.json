@@ -1,0 +1,45 @@
+{
+ "path": "/buy-signature-unlimited-website/",
+ "title": "Buy Signature Unlimited Website",
+ "h1": "Buy Signature Unlimited Website",
+ "description": "Yes, you can purchase a Signature website from Everbuilt Studio and own it outright. The design, code, content and domain are yours; you pay once and keep",
+ "html": "<h1>Buy Signature Unlimited Website</h1>\n<p>Yes, you can purchase a Signature website from Everbuilt Studio and own it outright. The design, code, content and domain are yours; you pay once and keep everything.</p>\n<h2>How it works for a full‑feature business site</h2>\n<ol><li>Choose the Signature package on the <b><a href=\"/signature-website-design-service/\">Signature website design service</a></b> page.</li><li>Pay a 50 % deposit; the remaining balance is due at launch.</li><li>Everbuilt Studio builds unlimited sections, galleries, an admin panel, spreadsheet‑driven events and email/form integrations.</li><li>After about a week of development you receive the live site and 90 days of free care.</li></ol>\n<h2>What you get and the cost</h2>\n<ul><li>Unlimited page sections and custom galleries.</li><li>Built‑in admin panel for easy content updates.</li><li>Spreadsheet‑based event management.</li><li>Email and form integrations.</li><li>Hosting at <b>$0/month</b> on Cloudflare Pages and GitHub.</li><li>One‑time fee of <b>$7,500</b> (plus 50 % deposit).</li></ul>\n<h2>FAQ</h2>\n<p><b>What does “own the site outright” mean?</b> You receive all source code, content files and the domain registration. No recurring ownership fees.</p>\n<p><b>Do I have to keep a maintenance plan?</b> No. After the included 90 days you may add a care plan at <b>$295/month</b> or <b>$595/month</b>, but you can cancel anytime.</p>\n<p><b>How quickly will the site be ready?</b> Typical turnaround is about a week from the start of development to launch.</p>\n<p><a href=\"/buy-signature-unlimited-website/\">Start your Signature website purchase now</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What does “own the site outright” mean?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You receive all source code, content files and the domain registration. No recurring ownership fees."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I have to keep a maintenance plan?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. After the included 90 days you may add a care plan at **$295/month** or **$595/month**, but you can cancel anytime."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How quickly will the site be ready?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Typical turnaround is about a week from the start of development to launch."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "buy signature unlimited website"
+ ],
+ "updated": "2026-12-10",
+ "draft_id": "d3b8d6c7b0",
+ "source": "seo"
+}
