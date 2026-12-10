@@ -1,0 +1,45 @@
+{
+ "path": "/buy-immersive-3d-site-package/",
+ "title": "Buy an Immersive 3D Site Package",
+ "h1": "Buy an Immersive 3D Site Package",
+ "description": "You can create an immersive 3D website that lets visitors explore your space in depth. The site is built, hosted, and delivered on schedule, and you own",
+ "html": "<h1>Buy an Immersive 3D Site Package</h1>\n<p>You can create an immersive 3D website that lets visitors explore your space in depth. The site is built, hosted, and delivered on schedule, and you own the code, content, and domain.</p>\n<h2>How the 3D Package Works for You</h2>\n<ol><li><b>Choose the 3D option</b> – visit the package page and confirm your interest.</li><li><b>Provide content</b> – upload photos, text, and any media you want displayed.</li><li><b>We build the site</b> – we create the 3D layout, galleries, and navigation.</li><li><b>You review</b> – we send a preview; you can request changes before final delivery.</li><li><b>Launch</b> – the site goes live on Cloudflare Pages and GitHub, with no hosting fee.</li></ol>\n<h2>What You Get / What It Costs</h2>\n<ul><li><b>Price</b>: $7,500</li><li><b>Features</b>: unlimited sections, galleries, admin panel, spreadsheet events, email and form integrations.</li><li><b>Hosting</b>: $0/month on Cloudflare Pages and GitHub.</li><li><b>Ownership</b>: you own the site outright – code, content, domain.</li><li><b>Support</b>: 90 days of free care after launch; optional care plans at $295/month or $595/month, cancel anytime.</li><li><b>Deposit</b>: 50% upfront, balance at launch.</li></ul>\n<h2>FAQ</h2>\n<p><b>Do I need to pay monthly for hosting?</b> No. Hosting is free on Cloudflare Pages and GitHub, so you only pay the one‑time design fee.</p>\n<p><b>Can I change the design after launch?</b> Yes. You own the code and content, so you can make changes yourself or hire us for updates.</p>\n<p><b>How long does the build take?</b> The 3D package is delivered within the standard timeline for a $7,500 project, typically about a week.</p>\n<p><a href=\"https://everbuiltstudio.com/buy-immersive-3d-site-package/\">Get Your Immersive 3D Site Now →</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Do I need to pay monthly for hosting?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Hosting is free on Cloudflare Pages and GitHub, so you only pay the one‑time design fee."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I change the design after launch?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. You own the code and content, so you can make changes yourself or hire us for updates."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How long does the build take?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The 3D package is delivered within the standard timeline for a $7,500 project, typically about a week."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "buy immersive 3d site package"
+ ],
+ "updated": "2026-12-10",
+ "draft_id": "d981fa1611",
+ "source": "seo"
+}
