@@ -1,0 +1,45 @@
+{
+ "path": "/purchase-custom-5-page-website/",
+ "title": "Purchase Custom 5‑Page Website",
+ "h1": "Purchase Custom 5‑Page Website",
+ "description": "Yes. This is the $2,950 launch package that gives you a fully owned website with up to five pages, custom design, contact forms and basic SEO. On this",
+ "html": "<h1>Purchase Custom 5‑Page Website</h1>\n<p>Yes. This is the $2,950 launch package that gives you a fully owned website with up to five pages, custom design, contact forms and basic SEO. On this page you can see what’s included, how to start, and what you’ll pay.</p>\n<h2>How it works for a new business website</h2>\n<ol><li>Fill out the brief on the <b>Launch</b> package page.</li><li>Pay a 50 % deposit; the balance is due at launch.</li><li>Everbuilt Studio designs and builds your site in about a week.</li><li>You receive the finished site, own all code, content and domain, and get 90 days of free care.</li></ol>\n<h2>What you get and the cost</h2>\n<ul><li><b>Price:</b> $2,950 (one‑time fee)</li><li><b>Pages:</b> up to 5 custom pages</li><li><b>Features:</b> custom design, contact forms, SEO basics, Cloudflare Pages hosting at $0/month, domain ownership.</li><li><b>Timeline:</b> roughly one week from deposit to launch.</li><li><b>After launch:</b> 90 days of free care; optional care plans at $295/month or $595/month, cancel anytime.</li></ul>\n<h2>FAQ</h2>\n<p><b>Do I own the website after launch?</b> Yes. You own the code, content and domain outright; there are no ongoing ownership fees.</p>\n<p><b>What if I need more than five pages?</b> For larger sites you can upgrade to the Signature service starting at $7,500, which offers unlimited sections and additional integrations.</p>\n<p><b>Is there any hosting cost?</b> Hosting is provided on Cloudflare Pages and GitHub at $0/month, included in the launch price.</p>\n<p>Ready to start? <a href=\"/custom-website-launch-package/\">Purchase the custom 5‑page website now</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Do I own the website after launch?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. You own the code, content and domain outright; there are no ongoing ownership fees."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What if I need more than five pages?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "For larger sites you can upgrade to the Signature service starting at $7,500, which offers unlimited sections and additional integrations."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is there any hosting cost?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Hosting is provided on Cloudflare Pages and GitHub at $0/month, included in the launch price."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "purchase custom 5 page website"
+ ],
+ "updated": "2026-12-10",
+ "draft_id": "d287657dab",
+ "source": "seo"
+}
