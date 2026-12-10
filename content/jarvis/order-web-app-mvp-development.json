@@ -1,0 +1,45 @@
+{
+ "path": "/order-web-app-mvp-development/",
+ "title": "Order Web App MVP Development",
+ "h1": "Order Web App MVP Development",
+ "description": "You can order a web‑app MVP from Everbuilt Studio and receive a functional product built on Cloudflare Pages and GitHub. You keep all code, content, and",
+ "html": "<h1>Order Web App MVP Development</h1>\n<p>You can order a web‑app MVP from Everbuilt Studio and receive a functional product built on Cloudflare Pages and GitHub. You keep all code, content, and the domain once the project launches.</p>\n<h2>How the process works</h2>\n<ol><li>Choose the <b>Platform</b> package priced at <b>$15 K</b>.</li><li>Provide your brief and any assets you have.</li><li>We develop the MVP on Cloudflare Pages and GitHub, so hosting costs <b>$0 / month</b>.</li><li>Review the prototype, request tweaks, and approve the final build.</li><li>Launch the app; ownership of the code, content, and domain transfers to you.</li></ol>\n<h2>What’s included</h2>\n<ul><li>Full‑stack web app or SaaS MVP built to your specifications.</li><li>90 days of free post‑launch care. After that you can add a care plan for <b>$295 / month</b> or <b>$595 / month</b>, cancel anytime.</li><li>Payment: <b>50 % deposit</b> up front, balance due at launch.</li></ul>\n<h2>FAQ</h2>\n<p><b>How long does the MVP take?</b> The timeline depends on the complexity of your brief and is discussed during the planning stage.</p>\n<p><b>Do I own the code and domain?</b> Yes. All projects are delivered with full ownership of the code, content, and domain.</p>\n<p><b>What support is available after the free care period?</b> You may continue with a care plan at <b>$295 / month</b> or <b>$595 / month</b>, and you can cancel at any time.</p>\n<h2>Next step</h2>\n<p>Ready to start? Click the button below to begin your MVP order.</p>\n<p><a href=\"/order-web-app-mvp-development/\">Start your MVP order</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How long does the MVP take?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The timeline depends on the complexity of your brief and is discussed during the planning stage."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I own the code and domain?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. All projects are delivered with full ownership of the code, content, and domain."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What support is available after the free care period?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You may continue with a care plan at **$295 / month** or **$595 / month**, and you can cancel at any time."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "order web app mvp development"
+ ],
+ "updated": "2026-12-10",
+ "draft_id": "d75717c00d",
+ "source": "seo"
+}
