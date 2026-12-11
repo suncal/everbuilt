@@ -1,0 +1,45 @@
+{
+ "path": "/launch-website-for-2-950/",
+ "title": "Launch a Website for $2,950",
+ "h1": "Launch a Website for $2,950",
+ "description": "For $2,950 you get a custom‑designed site with up to 5 pages, contact forms and basic SEO, built and ready to go in about a week. You own the code,",
+ "html": "<h1>Launch a Website for $2,950</h1>\n<p>For $2,950 you get a custom‑designed site with up to 5 pages, contact forms and basic SEO, built and ready to go in about a week. You own the code, content and domain outright and pay nothing for hosting.</p>\n<h2>How it works for a small business</h2>\n<ol><li>Choose the <b>Launch</b> package on the site.</li><li>Pay a 50 % deposit; the rest is due at launch.</li><li>Work with the studio remotely; they reply within one business day.</li><li>Receive the finished site (up to 5 pages) in roughly a week, hosted for $0/month on Cloudflare Pages and GitHub.</li></ol>\n<h2>What you get and the costs</h2>\n<ul><li>Custom design tailored to your brand</li><li>Up to <b>5 pages</b> with contact forms</li><li>Basic SEO setup</li><li>Full ownership of code, content and domain</li><li><b>$2,950</b> total price (50 % deposit, balance at launch)</li><li><b>90 days</b> of free post‑launch care; optional care plans thereafter at <b>$295/month</b> or <b>$595/month</b>, cancel anytime.</li></ul>\n<h2>FAQ</h2>\n<p><b>What does “launch” include?</b> It includes a custom design, up to five pages, contact forms, basic SEO and a week‑long development timeline.</p>\n<p><b>Do I have to keep a hosting contract?</b> No. Hosting is free ($0/month) on Cloudflare Pages and GitHub, and you keep the site after launch.</p>\n<p><b>Can I add more pages later?</b> You can discuss additional pages with the studio after launch.</p>\n<p>Ready to start? <a href=\"/custom-website-launch-package/\">Get your $2,950 launch website now</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What does “launch” include?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It includes a custom design, up to five pages, contact forms, basic SEO and a week‑long development timeline."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I have to keep a hosting contract?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Hosting is free ($0/month) on Cloudflare Pages and GitHub, and you keep the site after launch."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I add more pages later?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You can discuss additional pages with the studio after launch."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "launch website for $2,950"
+ ],
+ "updated": "2026-12-11",
+ "draft_id": "de2c11258f",
+ "source": "seo"
+}
