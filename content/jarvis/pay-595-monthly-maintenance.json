@@ -1,0 +1,45 @@
+{
+ "path": "/pay-595-monthly-maintenance/",
+ "title": "Pay $595 Monthly Maintenance for Your Website",
+ "h1": "Pay $595 Monthly Maintenance for Your Website",
+ "description": "You can keep your site running smoothly with a $595/month maintenance plan. The plan covers updates, security, backups, and support—no hidden fees.",
+ "html": "<h1>Pay $595 Monthly Maintenance for Your Website</h1>\n<p>You can keep your site running smoothly with a $595/month maintenance plan. The plan covers updates, security, backups, and support—no hidden fees.</p>\n<h2>How the $595 Monthly Maintenance Works for You</h2>\n<ol><li><b>Sign up</b> at the maintenance page and choose the $595/month option.</li><li><b>We schedule</b> routine checks and updates for your site.</li><li><b>You receive</b> a monthly report and support ticket access.</li><li><b>Your site stays</b> secure, backed up, and up‑to‑date.</li><li><b>Cancel anytime</b> if you decide to stop the service.</li></ol>\n<h2>What You Get / Costs / Limits</h2>\n<ul><li><b>Monthly fee:</b> $595</li><li><b>Coverage:</b> All updates, security patches, backups, and support.</li><li><b>No extra charges</b> for routine maintenance.</li><li><b>Cancellation</b> allowed at any time without penalty.</li><li><b>90 days of free care</b> after launch is separate from this plan.</li></ul>\n<h2>FAQ</h2>\n<p><b>What happens if I need a major upgrade?</b> Major upgrades are not included. You would need a separate project or a different plan.</p>\n<p><b>Do I have to pay for hosting?</b> No. Hosting is $0/month on Cloudflare Pages and GitHub, included in the maintenance plan.</p>\n<p><b>Can I switch to a lower plan later?</b> Yes, you can cancel or downgrade at any time.</p>\n<p><a href=\"/pay-595-monthly-maintenance/\">Start Your $595 Monthly Maintenance Plan</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What happens if I need a major upgrade?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Major upgrades are not included. You would need a separate project or a different plan."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I have to pay for hosting?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Hosting is $0/month on Cloudflare Pages and GitHub, included in the maintenance plan."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I switch to a lower plan later?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, you can cancel or downgrade at any time."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "pay $595 monthly maintenance"
+ ],
+ "updated": "2026-12-11",
+ "draft_id": "de12180fc2",
+ "source": "seo"
+}
