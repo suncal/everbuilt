@@ -1,0 +1,45 @@
+{
+ "path": "/deposit-50-for-web-project/",
+ "title": "Deposit 50% for Web Project – Get Your Site Built Fast",
+ "h1": "Deposit 50% for Web Project – Get Your Site Built Fast",
+ "description": "Yes, you can start a custom website with a 50 % deposit and own everything outright. After you pay the deposit, Everbuilt Studio designs, builds, and",
+ "html": "<h1>Deposit 50% for Web Project – Get Your Site Built Fast</h1>\n<p>Yes, you can start a custom website with a 50 % deposit and own everything outright. After you pay the deposit, Everbuilt Studio designs, builds, and launches your site, then hands you the code, content and domain.</p>\n<h2>How it works for a new business website</h2>\n<ol><li>Request a free homepage remake to see the style – no call, no payment details.</li><li>Choose a package (Launch $2,950, Signature $7,500, or Platform $15K).</li><li>Pay 50 % of the package price as a deposit.</li><li>Everbuilt Studio creates the site (up to 5 pages for Launch, unlimited sections for Signature).</li><li>When the site is ready, you pay the remaining balance and the site goes live.</li></ol>\n<h2>What you get and the costs</h2>\n<ul><li><b>Launch package</b> – $2,950 total, up to 5 pages, custom design, contact forms, basic SEO, about a week turnaround.</li><li><b>Signature package</b> – $7,500 total, unlimited sections, galleries, admin panel, spreadsheet events, email/form integrations.</li><li><b>Platform package</b> – $15 K total, web apps, SaaS MVPs, mobile apps.</li><li>All packages include <b>90 days of free care</b> after launch.</li><li>Ongoing care is optional at $295 / month or $595 / month, cancel any time.</li><li>Hosting is <b>$0/month</b> on Cloudflare Pages and GitHub.</li><li>You own the site outright – code, content, and domain stay with you.</li></ul>\n<h2>FAQ</h2>\n<p><b>What does the 50 % deposit cover?</b> It secures your spot, covers initial design work, and starts the development process. The remaining balance is due at launch.</p>\n<p><b>Can I see the design before paying the full amount?</b> Yes. The free homepage remake lets you evaluate the design style at no cost. You keep the design even if you decide not to continue.</p>\n<p><b>What happens after the 90‑day free care period?</b> You can add a care plan for $295 / month or $595 / month, or you can manage the site yourself – there are no hidden fees.</p>\n<p>Ready to start with a 50 % deposit? <b><a href=\"/custom-website-launch-package/\">Begin your project now</a></b>.</p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What does the 50 % deposit cover?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It secures your spot, covers initial design work, and starts the development process. The remaining balance is due at launch."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I see the design before paying the full amount?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. The free homepage remake lets you evaluate the design style at no cost. You keep the design even if you decide not to continue."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What happens after the 90‑day free care period?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You can add a care plan for $295 / month or $595 / month, or you can manage the site yourself – there are no hidden fees."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "deposit 50% for web project"
+ ],
+ "updated": "2026-12-13",
+ "draft_id": "d73bc3bff0",
+ "source": "seo"
+}
