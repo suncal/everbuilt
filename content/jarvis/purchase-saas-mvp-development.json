@@ -1,0 +1,45 @@
+{
+ "path": "/purchase-saas-mvp-development/",
+ "title": "Purchase SaaS MVP Development",
+ "h1": "Purchase SaaS MVP Development",
+ "description": "You can build a SaaS MVP with Everbuilt Studio. Choose the Platform package, pay a 50 % deposit, and receive a full‑stack web or mobile app that you own",
+ "html": "<h1>Purchase SaaS MVP Development</h1>\n<p>You can build a SaaS MVP with Everbuilt Studio. Choose the Platform package, pay a 50 % deposit, and receive a full‑stack web or mobile app that you own outright.</p>\n<h2>How it works</h2>\n<ol><li><b>Request a quote</b> – fill out the brief on the Platform page.</li><li><b>Pay 50 % deposit</b> – the balance is due at launch.</li><li><b>Development</b> – we build your MVP on a remote‑first workflow.</li><li><b>Launch</b> – the app goes live with zero hosting fees on Cloudflare Pages and GitHub.</li><li><b>Post‑launch care</b> – 90 days of free support; after that you can add a care plan or cancel anytime.</li></ol>\n<h2>What you get and the cost</h2>\n<ul><li><b>Platform package</b> – starts at <b>$15 K</b>.</li><li>Web apps, SaaS MVPs, and mobile apps.</li><li>Full ownership of code, content, and domain.</li><li>Hosting at <b>$0 /month</b> (Cloudflare Pages + GitHub).</li><li>90 days of free care; optional care plans at <b>$295/month</b> or <b>$595/month</b>.</li></ul>\n<h2>FAQ</h2>\n<p><b>What does “own the site outright” mean?</b> You receive all source files, the domain, and the content. No recurring licensing fees.</p>\n<p><b>Are there any hidden monthly charges?</b> No. Hosting is free, and the only ongoing cost is an optional care plan you can cancel at any time.</p>\n<p><b>How long does the MVP take to launch?</b> The timeline depends on the scope of the project. We will discuss the schedule after reviewing your brief.</p>\n<p><a href=\"/\">Start your SaaS MVP project now</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What does “own the site outright” mean?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You receive all source files, the domain, and the content. No recurring licensing fees."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Are there any hidden monthly charges?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Hosting is free, and the only ongoing cost is an optional care plan you can cancel at any time."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How long does the MVP take to launch?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The timeline depends on the scope of the project. We will discuss the schedule after reviewing your brief."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "purchase saas mvp development"
+ ],
+ "updated": "2026-12-13",
+ "draft_id": "dc375ed89f",
+ "source": "seo"
+}
