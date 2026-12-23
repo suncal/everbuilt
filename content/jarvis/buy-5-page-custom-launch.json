@@ -1,0 +1,45 @@
+{
+ "path": "/buy-5-page-custom-launch/",
+ "title": "Buy a 5‑Page Custom Launch",
+ "h1": "Buy a 5‑Page Custom Launch",
+ "description": "You can own a fully custom website with no monthly hosting fees. Pay a one‑time launch fee and keep the code, content, and domain.",
+ "html": "<h1>Buy a 5‑Page Custom Launch</h1>\n<p>You can own a fully custom website with no monthly hosting fees. Pay a one‑time launch fee and keep the code, content, and domain.</p>\n<h2>How it works</h2>\n<ol><li><b>Select the launch package</b> – $2,950 covers up to five pages, custom design, contact forms, and basic SEO.</li><li><b>Send your content</b> – Provide text, images, and any layout ideas.</li><li><b>Review the draft</b> – We share a design for your approval.</li><li><b>Launch</b> – The site is published on Cloudflare Pages and GitHub with $0/month hosting.</li><li><b>Support</b> – You receive 90 days of free care. After that you can choose a care plan at $295/month or $595/month, cancel anytime.</li></ol>\n<h2>What you get</h2>\n<ul><li><b>Launch fee:</b> $2,950 (50 % deposit, balance at launch)</li><li><b>Pages:</b> up to 5 custom pages</li><li><b>Design:</b> custom layout, contact forms, SEO basics</li><li><b>Hosting:</b> $0/month on Cloudflare Pages and GitHub</li><li><b>Ownership:</b> you own all code, content, and domain</li><li><b>Care:</b> 90 days free, then optional monthly plans</li></ul>\n<h2>FAQ</h2>\n<p><b>Do I need a developer after launch?</b> No. You receive the full code and can edit it yourself or give it to any developer.</p>\n<p><b>Is there a recurring hosting fee?</b> No. Hosting is free on Cloudflare Pages and GitHub.</p>\n<p><b>What if I need more than five pages later?</b> You can discuss additional options such as the Signature or Platform packages, which add more sections and functionality.</p>\n<p>Ready to start? <b><a href=\"/custom-website-launch-package/\">Start your 5‑Page Custom Launch</a></b>.</p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Do I need a developer after launch?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. You receive the full code and can edit it yourself or give it to any developer."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is there a recurring hosting fee?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Hosting is free on Cloudflare Pages and GitHub."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What if I need more than five pages later?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You can discuss additional options such as the Signature or Platform packages, which add more sections and functionality."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "buy 5 page custom launch"
+ ],
+ "updated": "2026-12-23",
+ "draft_id": "d48b1e54c7",
+ "source": "seo"
+}
