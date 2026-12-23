@@ -1,0 +1,45 @@
+{
+ "path": "/buy-90-days-free-support/",
+ "title": "Buy 90 Days Free Support",
+ "h1": "Buy 90 Days Free Support",
+ "description": "You can launch a custom website with Everbuilt Studio and receive 90 days of free maintenance. After that, you can choose a care plan or cancel whenever",
+ "html": "<h1>Buy 90 Days Free Support</h1>\n<p>You can launch a custom website with Everbuilt Studio and receive 90 days of free maintenance. After that, you can choose a care plan or cancel whenever you want.</p>\n<h2>How the 90‑Day Free Support Works</h2>\n<ol><li><b>Launch</b> your site with any package—Launch, Signature, or Platform.</li><li><b>Receive</b> 90 days of free care: updates, backups, and security patches.</li><li><b>Decide</b> after 90 days: keep the free period, switch to the $295/month plan, or the $595/month plan.</li><li><b>Cancel</b> any time; no lock‑in.</li></ol>\n<h2>What You Get / Costs</h2>\n<ul><li><b>Launch Package</b>: $2,950 (up to 5 pages, custom design, SEO basics).</li><li><b>Signature Package</b>: $7,500 (unlimited sections, admin panel, integrations).</li><li><b>Platform Package</b>: $15K (web apps, SaaS MVPs, mobile apps).</li><li><b>Deposit</b>: 50% upfront, balance at launch.</li><li><b>Hosting</b>: $0/month on Cloudflare Pages and GitHub.</li><li><b>Free Care</b>: 90 days after launch.</li><li><b>Optional Care Plans</b>: $295/month or $595/month, cancel anytime.</li></ul>\n<h2>FAQ</h2>\n<p><b>Do I have to pay for hosting after the free support ends?</b> Hosting remains free on Cloudflare Pages and GitHub; only the optional care plans cost money.</p>\n<p><b>Can I cancel the care plan at any time?</b> Yes, you can cancel any time, no penalties.</p>\n<p><b>What happens if I need a redesign after the free period?</b> You can schedule a redesign through our site; it will be billed separately.</p>\n<p><a href=\"https://everbuiltstudio.com/buy-90-days-free-support/\">Start your 90‑day free support today</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Do I have to pay for hosting after the free support ends?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Hosting remains free on Cloudflare Pages and GitHub; only the optional care plans cost money."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I cancel the care plan at any time?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, you can cancel any time, no penalties."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What happens if I need a redesign after the free period?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You can schedule a redesign through our site; it will be billed separately."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "buy 90 days free support"
+ ],
+ "updated": "2026-12-23",
+ "draft_id": "d3b1a60991",
+ "source": "seo"
+}
