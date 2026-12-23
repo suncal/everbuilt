@@ -1,0 +1,45 @@
+{
+ "path": "/purchase-15k-web-app-platform/",
+ "title": "Purchase $15 K Web App Platform",
+ "h1": "Purchase $15 K Web App Platform",
+ "description": "You can buy a $15 K web app platform that delivers a full‑stack web or SaaS MVP you own outright. Hosting is $0 /month on Cloudflare Pages and GitHub, and",
+ "html": "<h1>Purchase $15 K Web App Platform</h1>\n<p>You can buy a $15 K web app platform that delivers a full‑stack web or SaaS MVP you own outright. Hosting is $0 /month on Cloudflare Pages and GitHub, and you receive 90 days of free post‑launch care.</p>\n<h2>How the purchase works</h2>\n<ol><li>Fill out the brief on this page.</li><li>Pay a 50 % deposit; we begin building on Cloudflare Pages and GitHub.</li><li>In about a week we deliver a functional web app with admin panel, API integrations, and mobile‑ready design.</li><li>After launch you receive all source files, the domain, and full ownership.</li></ol>\n<h2>What’s included for $15 K</h2>\n<ul><li>Unlimited sections, custom admin panel, spreadsheet‑driven events, email and form integrations.</li><li>Full source code, content, and domain transferred to you.</li><li>Free hosting at $0 /month on Cloudflare Pages.</li><li>90 days of free care after launch.</li></ul>\n<h2>Ongoing support options</h2>\n<p>After the free care period you can add a care plan for $295 /month or $595 /month. Plans can be cancelled at any time.</p>\n<h2>Who this service is for</h2>\n<p>Businesses, nonprofits, founders, and individuals who need a web app, SaaS MVP, or mobile‑ready site. We work remotely and reply within one business day.</p>\n<h2>FAQ</h2>\n<p><b>What does the $15 K fee cover?</b> It covers all development work for a web app or SaaS MVP, including custom design, admin tools, integrations, and mobile responsiveness. Hosting is provided at $0 /month.</p>\n<p><b>Do I keep everything after launch?</b> Yes. You own the code, content, and domain outright. There are no ongoing licensing fees.</p>\n<p><b>What if I need help after the 90‑day free care period?</b> You can continue with a care plan at $295 /month or $595 /month, or you can manage the site yourself.</p>\n<h2>Next step</h2>\n<p>Ready to start? Click the <b>Start Purchase</b> button below to begin the brief and secure your 50 % deposit.</p>\n<p><a href=\"/purchase-15k-web-app-platform/\">Start Purchase</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What does the $15 K fee cover?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It covers all development work for a web app or SaaS MVP, including custom design, admin tools, integrations, and mobile responsiveness. Hosting is provided at $0 /month."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I keep everything after launch?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. You own the code, content, and domain outright. There are no ongoing licensing fees."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What if I need help after the 90‑day free care period?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You can continue with a care plan at $295 /month or $595 /month, or you can manage the site yourself."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "purchase $15k web app platform"
+ ],
+ "updated": "2026-12-23",
+ "draft_id": "dfbdb0be49",
+ "source": "seo"
+}
