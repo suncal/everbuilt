@@ -1,0 +1,45 @@
+{
+ "path": "/buy-unlimited-sections-signature/",
+ "title": "Buy Unlimited Sections Signature",
+ "h1": "Buy Unlimited Sections Signature",
+ "description": "You can purchase a full‑featured website with unlimited sections, galleries, an admin panel, and integrations for just $7,500. The site is yours",
+ "html": "<h1>Buy Unlimited Sections Signature</h1>\n<p>You can purchase a full‑featured website with unlimited sections, galleries, an admin panel, and integrations for just $7,500. The site is yours outright—code, content, and domain—without ongoing fees.</p>\n<h2>How it works for a nonprofit needing a dynamic online presence</h2>\n<ol><li><b>Book a quick call</b> – We’ll discuss your mission, audience, and design preferences.</li><li><b>Receive a free homepage remake</b> – No payment needed. If you’re not happy, you keep the design.</li><li><b>Sign the contract</b> – You pay 50% upfront; the balance is due at launch.</li><li><b>Launch in about a week</b> – We deliver up to 5 pages, custom design, contact forms, and basic SEO.</li><li><b>Enjoy 90 days of free care</b> – After that, optional plans start at $295/month or $595/month, cancel anytime.</li></ol>\n<h2>What you get / what it costs / limits</h2>\n<ul><li><b>Price:</b> $7,500 total.</li><li><b>Deposit:</b> 50% before work starts.</li><li><b>Pages:</b> Up to 5 pages.</li><li><b>Features:</b> Unlimited sections, galleries, admin panel, spreadsheet events, email and form integrations.</li><li><b>Hosting:</b> $0/month on Cloudflare Pages and GitHub.</li><li><b>Downtime:</b> 0 minutes.</li><li><b>Care:</b> 90 days free; optional $295/month or $595/month thereafter.</li></ul>\n<h2>FAQ</h2>\n<p><b>Question?</b> *Do I need to pay monthly for hosting?* <b>Answer:</b> No. Hosting is free on Cloudflare Pages and GitHub.</p>\n<p><b>Question?</b> *Can I change the design after launch?* <b>Answer:</b> Yes. You own the code and content, so you can update the site whenever you want.</p>\n<p><b>Question?</b> *What if I need a mobile app later?* <b>Answer:</b> We offer a platform package from $15K for web apps, SaaS MVPs, and mobile apps.</p>\n<p><a href=\"https://everbuiltstudio.com/signature-website-design-service/\">Get your unlimited‑sections signature website now</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Question?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "*Do I need to pay monthly for hosting?*"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Answer:** No. Hosting is free on Cloudflare Pages and GitHub.\n\n**Question?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "*Can I change the design after launch?*"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Answer:** Yes. You own the code and content, so you can update the site whenever you want.\n\n**Question?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "*What if I need a mobile app later?*"
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "buy unlimited sections signature"
+ ],
+ "updated": "2026-12-23",
+ "draft_id": "d0be2f69bd",
+ "source": "seo"
+}
