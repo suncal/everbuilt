@@ -1,0 +1,45 @@
+{
+ "path": "/buy-50-deposit-now/",
+ "title": "Buy 50% Deposit Now",
+ "h1": "Buy 50% Deposit Now",
+ "description": "You can secure your custom website or app by paying a 50 % deposit today. After payment, we give you a design brief, timeline, and start date.",
+ "html": "<h1>Buy 50% Deposit Now</h1>\n<p>You can secure your custom website or app by paying a 50 % deposit today. After payment, we give you a design brief, timeline, and start date.</p>\n<h2>How it works for a new business website</h2>\n<ol><li>Pick a package: Launch, Signature, or Platform.</li><li>Pay 50 % of the listed price on this page.</li><li>We start design and development. You keep full ownership of code, content, and domain.</li></ol>\n<h2>What you get and the costs</h2>\n<ul><li><b>Launch</b> – $2,950 total. Up to 5 pages, custom design, contact forms, basic SEO, about a week delivery.</li><li><b>Signature</b> – $7,500 total. Unlimited sections, galleries, admin panel, spreadsheet events, email and form integrations.</li><li><b>Platform</b> – $15 K total. Web apps, SaaS MVPs, mobile apps.</li></ul>\n<p>All packages need a 50 % deposit; the balance is due at launch. Hosting is $0 / month on Cloudflare Pages and GitHub. After launch you get 90 days of free care. Optional care plans are $295 / month or $595 / month, cancel anytime.</p>\n<h2>FAQ</h2>\n<p><b>When will my site be live?</b> Launch projects are typically delivered in about a week. Platform projects have a timeline set in the project brief.</p>\n<p><b>Do I own the site after I pay?</b> Yes. You own the code, content, and domain outright.</p>\n<p><b>What if I need changes after launch?</b> You have 90 days of free care for tweaks. After that you can add a care plan or request a one‑time update.</p>\n<p>Ready to secure your project? <a href=\"/buy-50-deposit-now/\">Buy 50% Deposit Now</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "When will my site be live?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Launch projects are typically delivered in about a week. Platform projects have a timeline set in the project brief."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I own the site after I pay?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. You own the code, content, and domain outright."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What if I need changes after launch?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You have 90 days of free care for tweaks. After that you can add a care plan or request a one‑time update."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "buy 50% deposit now"
+ ],
+ "updated": "2026-12-27",
+ "draft_id": "dfad1d70c9",
+ "source": "seo"
+}
