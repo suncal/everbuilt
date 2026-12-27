@@ -1,0 +1,45 @@
+{
+ "path": "/buy-295-monthly-care/",
+ "title": "Buy $295 Monthly Care",
+ "h1": "Buy $295 Monthly Care",
+ "description": "Yes, you can add ongoing support for your site for $295 a month. After the free 90‑day care period ends, choose this plan to keep your site updated and",
+ "html": "<h1>Buy $295 Monthly Care</h1>\n<p>Yes, you can add ongoing support for your site for $295 a month. After the free 90‑day care period ends, choose this plan to keep your site updated and running smoothly.</p>\n<h2>How it works after your launch</h2>\n<ol><li>Launch your site with the <b>Launch</b> package ($2,950) or a higher tier.</li><li>Receive 90 days of free care – updates, minor fixes, and monitoring.</li><li>When the free period ends, click <b>Buy $295 Monthly Care</b> to start the paid plan.</li><li>Pay $295 each month; you can cancel any time.</li><li>Everbuilt Studio continues to handle updates, security checks, and minor content tweaks.</li></ol>\n<h2>What you get for $295/month</h2>\n<ul><li>Ongoing site maintenance and minor updates.</li><li>Monitoring of hosting on Cloudflare Pages (still $0/month).</li><li>Access to the same team that built your site, with replies within one business day.</li><li>No additional fees beyond the monthly charge; you keep full ownership of code, content, and domain.</li></ul>\n<h2>FAQ</h2>\n<p><b>When does the paid care start?</b> It begins after the 90‑day free care period that follows your launch.</p>\n<p><b>Can I stop the care plan later?</b> Yes, you may cancel at any time; there is no lock‑in.</p>\n<p><b>What if I need a larger change than a minor update?</b> Major redesigns or new features are billed separately; the $295 plan covers routine maintenance only.</p>\n<p><a href=\"/buy-295-monthly-care/\">Start your $295 monthly care plan now</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "When does the paid care start?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It begins after the 90‑day free care period that follows your launch."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I stop the care plan later?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, you may cancel at any time; there is no lock‑in."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What if I need a larger change than a minor update?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Major redesigns or new features are billed separately; the $295 plan covers routine maintenance only."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "buy $295 monthly care"
+ ],
+ "updated": "2026-12-27",
+ "draft_id": "de02a9ace4",
+ "source": "seo"
+}
