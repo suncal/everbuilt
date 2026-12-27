@@ -1,0 +1,45 @@
+{
+ "path": "/buy-90-days-free-care/",
+ "title": "Buy 90 Days Free Care for Your New Website",
+ "h1": "Buy 90 Days Free Care for Your New Website",
+ "description": "Yes. When you launch a site with Everbuilt Studio you get 90 days of free care included. After that you can keep the site you own outright and add a",
+ "html": "<h1>Buy 90 Days Free Care for Your New Website</h1>\n<p>Yes. When you launch a site with Everbuilt Studio you get 90 days of free care included. After that you can keep the site you own outright and add a monthly care plan if you wish.</p>\n<h2>How it works for a small‑business launch</h2>\n<ol><li>Choose the <b>Launch package</b> – $2,950 for up to 5 pages, custom design, contact forms and basic SEO.</li><li>Pay 50 % deposit, the rest at launch.</li><li>Everbuilt builds the site (about a week) and hosts it for $0/month on Cloudflare Pages and GitHub.</li><li>When the site goes live you receive 90 days of free care: bug fixes, minor updates and support.</li><li>After 90 days you may add a care plan at $295 / month or $595 / month, cancel anytime.</li></ol>\n<h2>What you get and the costs</h2>\n<ul><li><b>Launch package</b>: $2,950, up to 5 pages, custom design, contact forms, SEO basics.</li><li><b>Ownership</b>: you own the code, content and domain outright.</li><li><b>Hosting</b>: $0/month, managed on Cloudflare Pages and GitHub.</li><li><b>Free care</b>: 90 days of post‑launch support included at no extra charge.</li><li><b>Optional care plans</b>: $295/month (basic) or $595/month (extended) after the free period.</li></ul>\n<h2>FAQ</h2>\n<p><b>What does “90 days free care” cover?</b> It includes bug fixes, minor content updates, and general support for the first three months after launch.</p>\n<p><b>Do I have to keep a care plan after the free period?</b> No. The care plan is optional; you can cancel at any time.</p>\n<p><b>Is there any hidden hosting fee?</b> No. Hosting is $0/month on Cloudflare Pages and GitHub; you only pay the one‑time design fee and any optional care plan you choose.</p>\n<p><a href=\"/custom-website-launch-package/\">Get started with 90 days free care</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What does “90 days free care” cover?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It includes bug fixes, minor content updates, and general support for the first three months after launch."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I have to keep a care plan after the free period?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. The care plan is optional; you can cancel at any time."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is there any hidden hosting fee?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Hosting is $0/month on Cloudflare Pages and GitHub; you only pay the one‑time design fee and any optional care plan you choose."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "buy 90 days free care"
+ ],
+ "updated": "2026-12-27",
+ "draft_id": "d8c1974d00",
+ "source": "seo"
+}
