@@ -1,0 +1,45 @@
+{
+ "path": "/buy-2-100-photo-gallery/",
+ "title": "Buy a 2,100‑Plus Photo Gallery for Your Website",
+ "h1": "Buy a 2,100‑Plus Photo Gallery for Your Website",
+ "description": "You can add a 2,100‑plus photo gallery to a site you own outright. Use Everbuilt Studio’s Signature package, pay a 50% deposit, and the gallery is built",
+ "html": "<h1>Buy a 2,100‑Plus Photo Gallery for Your Website</h1>\n<p>You can add a 2,100‑plus photo gallery to a site you own outright. Use Everbuilt Studio’s Signature package, pay a 50% deposit, and the gallery is built as part of the design service.</p>\n<h2>How It Works</h2>\n<ol><li><b>Choose the Signature package</b> – starts at $7,500.</li><li><b>Send your images</b> – you provide the 2,100+ photos.</li><li><b>Everbuilt builds the gallery</b> – unlimited sections, an admin panel, and any necessary email or form integrations.</li><li><b>Review and approve</b> – you see a draft, request minor tweaks, and give final approval.</li><li><b>Launch</b> – the site goes live with 0 minutes downtime. You own the code, content, and domain.</li></ol>\n<h2>What You Get</h2>\n<ul><li>Unlimited sections, including a 2,100‑plus photo gallery.</li><li>Admin panel for easy updates.</li><li>Spreadsheet‑driven event handling, email and form integrations.</li><li>Hosting at $0/month on Cloudflare Pages and GitHub.</li><li>90 days of free care after launch; optional care plans at $295/month or $595/month, cancel anytime.</li><li>Payment: 50% deposit, balance due at launch.</li></ul>\n<h2>FAQ</h2>\n<p><b>What is the cost for a large photo gallery?</b> The Signature package starts at $7,500 and includes the gallery.</p>\n<p><b>Do I own the site after it’s built?</b> Yes. You own the code, content, and domain outright; there are no hidden ongoing fees for ownership.</p>\n<p><b>What if I need ongoing support after the free care period?</b> You can add a care plan for $295/month or $595/month, and you may cancel at any time.</p>\n<p><a href=\"/signature-website-design-service/\">Start your 2,100‑plus photo gallery project now</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is the cost for a large photo gallery?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The Signature package starts at $7,500 and includes the gallery."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I own the site after it’s built?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. You own the code, content, and domain outright; there are no hidden ongoing fees for ownership."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What if I need ongoing support after the free care period?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You can add a care plan for $295/month or $595/month, and you may cancel at any time."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "buy 2,100+ photo gallery"
+ ],
+ "updated": "2026-12-28",
+ "draft_id": "d16a55c2ef",
+ "source": "seo"
+}
