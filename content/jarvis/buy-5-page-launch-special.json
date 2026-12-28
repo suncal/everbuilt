@@ -1,0 +1,47 @@
+{
+ "path": "/buy-5-page-launch-special/",
+ "title": "Buy 5‑Page Launch Special",
+ "h1": "Buy 5‑Page Launch Special",
+ "description": "Yes, you can get a custom 5‑page website built and launched for a fixed price. Click the button below to start the free homepage remake and move toward",
+ "html": "<h1>Buy 5‑Page Launch Special</h1>\n<p>Yes, you can get a custom 5‑page website built and launched for a fixed price. Click the button below to start the free homepage remake and move toward your live site.</p>\n<h2>How it works for a new business website</h2>\n<ol><li>Request the free homepage remake – no call, no payment details.</li><li>Review the design; if you don’t like it, you keep the mockup at no cost.</li><li>Approve the design and pay a 50 % deposit.</li><li>Everbuilt Studio builds up to 5 pages, adds contact forms and basic SEO.</li><li>After about a week, you receive the live site and own all code, content, and the domain.</li></ol>\n<h2>What you get and what it costs</h2>\n<ul><li><b>Launch package price:</b> $2,950 total (50 % deposit up front, balance at launch).</li><li><b>Pages included:</b> up to 5 custom‑designed pages.</li><li><b>Features:</b> contact forms, SEO basics, Cloudflare Pages hosting at $0/month, domain ownership.</li><li><b>Post‑launch care:</b> 90 days of free support, then optional care plans at $295/month or $595/month, cancel anytime.</li></ul>\n<h2>FAQ</h2>\n<p><b>What does the $2,950 cover?</b> It covers design, development of up to five pages, contact forms, basic SEO, and a week‑long build timeline.</p>\n<p><b>Do I have to keep a monthly hosting fee?</b> No. Hosting is provided on Cloudflare Pages and GitHub at $0/month.</p>\n<p><b>Can I add more pages later?</b> Yes. Additional pages can be added through the Signature or Platform services, which start at $7,500 and $15 K respectively.</p>\n<p><b>What if I’m not happy with the design?</b> The free homepage remake lets you see the design first; you can decline without any charge.</p>\n<p><b>How quickly will my site be live?</b> The launch package typically completes in about one week after the deposit.</p>\n<p><a href=\"/free-homepage-remake/\">Start your free homepage remake and lock in the 5‑page launch special</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What does the $2,950 cover?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It covers design, development of up to five pages, contact forms, basic SEO, and a week‑long build timeline."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I have to keep a monthly hosting fee?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Hosting is provided on Cloudflare Pages and GitHub at $0/month."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I add more pages later?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Additional pages can be added through the Signature or Platform services, which start at $7,500 and $15 K respectively."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "buy 5 page launch special",
+  "buy 5 page launch cost",
+  "buy 5 page launch fee"
+ ],
+ "updated": "2026-12-28",
+ "draft_id": "d6b221ef39",
+ "source": "seo"
+}
