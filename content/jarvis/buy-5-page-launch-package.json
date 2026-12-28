@@ -1,0 +1,47 @@
+{
+ "path": "/buy-5-page-launch-package/",
+ "title": "Buy 5‑Page Launch Package",
+ "h1": "Buy 5‑Page Launch Package",
+ "description": "You can buy a 5‑page launch package for a custom‑designed site. The site is yours outright—code, content, domain. Hosting is free on Cloudflare Pages and",
+ "html": "<h1>Buy 5‑Page Launch Package</h1>\n<p>You can buy a 5‑page launch package for a custom‑designed site. The site is yours outright—code, content, domain. Hosting is free on Cloudflare Pages and GitHub.</p>\n<h2>How the 5‑Page Launch Works</h2>\n<ol><li>You choose the package on the site.</li><li>We design up to five pages in about a week.</li><li>The package includes contact forms and basic SEO.</li><li>You pay 50 % upfront, the rest at launch.</li><li>After launch you get 90 days of free care.</li></ol>\n<h2>What You Get / What It Costs</h2>\n<ul><li><b>Launch fee</b>: $2,950</li><li><b>Pages</b>: up to 5</li><li><b>Design</b>: custom, no templates</li><li><b>Hosting</b>: $0/month on Cloudflare Pages and GitHub</li><li><b>Support</b>: 90 days free care, then optional plans at $295/month or $595/month</li><li><b>Ownership</b>: you own the site code, content, and domain</li></ul>\n<h2>FAQ</h2>\n<p><b>Do I need to pay monthly for hosting?</b> No. Hosting is free on Cloudflare Pages and GitHub.</p>\n<p><b>What happens after the 90 days of free care?</b> You can cancel or choose a care plan at $295/month or $595/month. You can cancel anytime.</p>\n<p><b>Is the design fixed once I approve it?</b> You can keep the design or keep the original if you don’t like the remake. No call or payment details are required for the free homepage remake.</p>\n<p><a href=\"https://everbuiltstudio.com/buy-5-page-launch-package/\">Buy the 5‑Page Launch Package now</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Do I need to pay monthly for hosting?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Hosting is free on Cloudflare Pages and GitHub."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What happens after the 90 days of free care?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You can cancel or choose a care plan at $295/month or $595/month. You can cancel anytime."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is the design fixed once I approve it?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You can keep the design or keep the original if you don’t like the remake. No call or payment details are required for the free homepage remake."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "buy 5 page launch package",
+  "buy 5 page launch deal",
+  "buy 5 page launch offer"
+ ],
+ "updated": "2026-12-28",
+ "draft_id": "df11a1378a",
+ "source": "seo"
+}
