@@ -1,0 +1,45 @@
+{
+ "path": "/buy-78-gb-storage/",
+ "title": "Buy 78 GB Storage for Your Website",
+ "h1": "Buy 78 GB Storage for Your Website",
+ "description": "You can add 78 GB of image and file storage to a site built by Everbuilt Studio. The storage works with any design package or the free homepage remake,",
+ "html": "<h1>Buy 78 GB Storage for Your Website</h1>\n<p>You can add 78 GB of image and file storage to a site built by Everbuilt Studio. The storage works with any design package or the free homepage remake, and you keep full ownership of the site.</p>\n<h2>How it works for a photo‑heavy portfolio</h2>\n<ol><li>Choose a design package (Launch $2,950, Signature $7,500, or Platform $15K).</li><li>Send the images you want stored; we upload them to the site’s Cloudflare Pages repository.</li><li>We configure the site to serve the files directly from Cloudflare, giving you 78 GB of fast, zero‑downtime storage.</li><li>After launch you own the code, content, and domain, and you can add more files later through the admin panel (Signature) or custom code (Platform).</li></ol>\n<h2>What you get and the cost</h2>\n<ul><li><b>78 GB of storage</b> on Cloudflare Pages – hosting is $0/month.</li><li>Full ownership of the site, including all code, content, and domain.</li><li>Free homepage remake lets you test the storage before committing to a paid design.</li><li>Launch package includes up to 5 pages, contact forms, and basic SEO for $2,950.</li><li>Signature package adds unlimited sections, galleries, admin panel, and integrations for $7,500.</li><li>Platform package supports web apps, SaaS MVPs, and mobile apps for $15 K.</li><li>50 % deposit, balance due at launch.</li><li>90 days of free care after launch; optional care plans are $295/month or $595/month and can be cancelled any time.</li></ul>\n<h2>FAQ</h2>\n<p><b>Do I pay any monthly hosting fee for the 78 GB?</b> No. Hosting is $0/month on Cloudflare Pages and GitHub.</p>\n<p><b>Can I keep the 78 GB if I later switch to a different design package?</b> Yes. All files remain in the repository you own, so you can migrate or expand them at any time.</p>\n<p><b>What happens after the 90‑day free care period?</b> You may continue with a care plan for $295/month or $595/month, or manage the site yourself.</p>\n<h2>Next step</h2>\n<p>Start with the free homepage remake and see how the 78 GB storage fits your project. <a href=\"/free-homepage-remake/\">Get started now</a>.</p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Do I pay any monthly hosting fee for the 78 GB?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Hosting is $0/month on Cloudflare Pages and GitHub."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I keep the 78 GB if I later switch to a different design package?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. All files remain in the repository you own, so you can migrate or expand them at any time."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What happens after the 90‑day free care period?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You may continue with a care plan for $295/month or $595/month, or manage the site yourself."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "buy 78 gb storage"
+ ],
+ "updated": "2026-12-28",
+ "draft_id": "d5e68ae2d3",
+ "source": "seo"
+}
