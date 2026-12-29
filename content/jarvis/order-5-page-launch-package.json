@@ -1,0 +1,45 @@
+{
+ "path": "/order-5-page-launch-package/",
+ "title": "Order 5‑Page Launch Package",
+ "h1": "Order 5‑Page Launch Package",
+ "description": "You can order a custom five‑page website for a one‑time fee of $2,950. The package includes contact forms, basic SEO and full ownership of the code,",
+ "html": "<h1>Order 5‑Page Launch Package</h1>\n<p>You can order a custom five‑page website for a one‑time fee of $2,950. The package includes contact forms, basic SEO and full ownership of the code, content and domain.</p>\n<h2>How it works</h2>\n<ol><li>Pay a 50 % deposit to start the project.</li><li>Send us your copy, images and any branding assets you have.</li><li>We design and build up to five pages on Cloudflare Pages and connect your domain.</li><li>We add contact forms, basic SEO and run final tests.</li><li>You receive the live site, the GitHub repository and full ownership.</li></ol>\n<h2>What you get</h2>\n<ul><li>Custom design for up to 5 pages</li><li>Contact forms and basic SEO</li><li>Hosting at $0 / month on Cloudflare Pages + GitHub</li><li>Full ownership of code, content and domain</li><li>90 days of free post‑launch care (optional care plans after that at $295 / month or $595 / month)</li></ul>\n<h2>FAQ</h2>\n<p><b>When will my site be live?</b> The typical turnaround is about one week after the deposit and receipt of your assets.</p>\n<p><b>Do I have to keep paying for hosting?</b> No. Hosting is free on Cloudflare Pages and GitHub; there are no monthly fees unless you choose a care plan.</p>\n<p><b>What happens after the 90‑day free care period?</b> You can continue with a care plan for $295 / month or $595 / month, or you can manage the site yourself at any time.</p>\n<h2>Next step</h2>\n<p>Click the button below to place your order and submit the deposit.</p>\n<p><a href=\"/custom-website-launch-package/\">Start your 5‑page launch now</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "When will my site be live?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The typical turnaround is about one week after the deposit and receipt of your assets."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I have to keep paying for hosting?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Hosting is free on Cloudflare Pages and GitHub; there are no monthly fees unless you choose a care plan."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What happens after the 90‑day free care period?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You can continue with a care plan for $295 / month or $595 / month, or you can manage the site yourself at any time."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "order 5 page launch package"
+ ],
+ "updated": "2026-12-29",
+ "draft_id": "df3dbe364e",
+ "source": "seo"
+}
