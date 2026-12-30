@@ -1,0 +1,45 @@
+{
+ "path": "/purchase-2-100-photo-gallery/",
+ "title": "Purchase 2,100+ Photo Gallery",
+ "h1": "Purchase 2,100+ Photo Gallery",
+ "description": "You can add a 2,100+ photo gallery to a site you own outright. The gallery is part of our Signature website design service.",
+ "html": "<h1>Purchase 2,100+ Photo Gallery</h1>\n<p>You can add a 2,100+ photo gallery to a site you own outright. The gallery is part of our Signature website design service.</p>\n<h2>How it works for a large photo gallery project</h2>\n<ol><li>Request the free homepage remake to see the design style – no call, no payment required.</li><li>Approve the design, then pay the 50 % deposit for the Signature website design service.</li><li>Everbuilt builds the gallery with unlimited sections, a custom admin panel, and spreadsheet‑driven event handling.</li><li>You receive the finished site with SEO basics and contact forms.</li><li>Launch the site, own all code, content, and domain, and enjoy 90 days of free care.</li></ol>\n<h2>What you get and what it costs</h2>\n<ul><li><b>Signature package</b>: $7,500 total (50 % deposit, balance at launch).</li><li>Unlimited sections, galleries, admin panel, email/form integrations.</li><li>Hosting at $0/month on Cloudflare Pages and GitHub.</li><li>90 days of free post‑launch care; optional care plans thereafter at $295 / month or $595 / month, cancel any time.</li><li>Full ownership of the site, including code, content, and domain.</li></ul>\n<h2>FAQ</h2>\n<p><b>What does “own the site outright” mean?</b> You receive all source files, the domain registration, and the hosting setup, so you can move or modify the site whenever you wish.</p>\n<p><b>Can I add more photos later without extra cost?</b> The Signature service includes unlimited sections and galleries, so you can keep adding photos through the admin panel at no additional fee.</p>\n<p><b>How quickly will the gallery be live?</b> The project timeline is determined after the design approval; we will provide a specific schedule at that time.</p>\n<p><a href=\"/signature-website-design-service/\">Start your 2,100+ photo gallery project now</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What does “own the site outright” mean?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You receive all source files, the domain registration, and the hosting setup, so you can move or modify the site whenever you wish."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I add more photos later without extra cost?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The Signature service includes unlimited sections and galleries, so you can keep adding photos through the admin panel at no additional fee."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How quickly will the gallery be live?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The project timeline is determined after the design approval; we will provide a specific schedule at that time."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "purchase 2,100+ photo gallery"
+ ],
+ "updated": "2026-12-30",
+ "draft_id": "d827069388",
+ "source": "seo"
+}
