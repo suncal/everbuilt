@@ -1,0 +1,45 @@
+{
+ "path": "/purchase-90-day-free-care/",
+ "title": "Purchase 90‑Day Free Care",
+ "h1": "Purchase 90‑Day Free Care",
+ "description": "You can buy a 90‑day free care package after your site launches. The package keeps your site running smoothly with no extra cost for three months.",
+ "html": "<h1>Purchase 90‑Day Free Care</h1>\n<p>You can buy a 90‑day free care package after your site launches. The package keeps your site running smoothly with no extra cost for three months.</p>\n<h2>How it works for a new launch</h2>\n<ol><li><b>Launch your site</b> with any of our design packages.</li><li><b>Choose the 90‑day free care</b> option on the purchase page.</li><li><b>Pay the 50 % deposit</b> when you order.</li><li><b>Receive full care</b> for the first 90 days after launch.</li><li><b>Decide later</b> whether to keep care at $295 / month or $595 / month, or cancel anytime.</li></ol>\n<h2>What you get</h2>\n<ul><li>90 days of free maintenance after launch.</li><li>50 % deposit required at purchase.</li><li>Optional care plans at $295 / month or $595 / month after the free period.</li><li>No monthly hosting fee; hosting is $0 / month on Cloudflare Pages and GitHub.</li><li>Full ownership of code, content, and domain.</li></ul>\n<h2>FAQ</h2>\n<p><b>Question?</b> What happens after the 90‑day free period? <b>Answer:</b> You can continue with a paid care plan at $295 / month or $595 / month, or cancel with no penalty.</p>\n<p><b>Question?</b> Do I need to pay anything upfront? <b>Answer:</b> A 50 % deposit is required when you place the order. The balance is due at launch.</p>\n<p><b>Question?</b> Is the free care included with every package? <b>Answer:</b> Yes, the 90‑day free care is available for all launch packages.</p>\n<p><a href=\"https://everbuiltstudio.com/purchase-90-day-free-care/\">Purchase 90‑Day Free Care</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Question?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "What happens after the 90‑day free period?"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Answer:** You can continue with a paid care plan at $295 / month or $595 / month, or cancel with no penalty.\n\n**Question?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Do I need to pay anything upfront?"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Answer:** A 50 % deposit is required when you place the order. The balance is due at launch.\n\n**Question?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Is the free care included with every package?"
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "purchase 90 day free care"
+ ],
+ "updated": "2026-12-30",
+ "draft_id": "d210c3b133",
+ "source": "seo"
+}
