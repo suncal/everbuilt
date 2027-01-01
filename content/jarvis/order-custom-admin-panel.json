@@ -1,0 +1,45 @@
+{
+ "path": "/order-custom-admin-panel/",
+ "title": "Order Custom Admin Panel",
+ "h1": "Order Custom Admin Panel",
+ "description": "Yes, you can add a custom admin panel to a website you already own. On this page you choose the “Signature” service, tell us your requirements, and we",
+ "html": "<h1>Order Custom Admin Panel</h1>\n<p>Yes, you can add a custom admin panel to a website you already own. On this page you choose the “Signature” service, tell us your requirements, and we build the panel into your site.</p>\n<h2>How it works for a new admin panel</h2>\n<ol><li>Visit the <b>Signature website design service</b> page and click “Start a project”.</li><li>Fill out the brief describing the admin features you need (galleries, spreadsheet events, email integrations, etc.).</li><li>Pay a 50 % deposit; we begin development.</li><li>Within about a week we deliver the panel, fully integrated with your existing pages.</li><li>After launch you get 90 days of free care; you can keep the panel forever and own all code, content, and the domain.</li></ol>\n<h2>What you get and the cost</h2>\n<ul><li>Unlimited sections and custom admin interface.</li><li>Built‑in galleries, spreadsheet‑driven events, email and form integrations.</li><li>One‑time fee of <b>$7,500</b> (50 % deposit up front, balance at launch).</li><li>Hosting remains <b>$0/month</b> on Cloudflare Pages and GitHub.</li><li>90 days of free post‑launch care; optional ongoing care at <b>$295/month</b> or <b>$595/month</b>, cancel any time.</li></ul>\n<h2>FAQ</h2>\n<p><b>What does “own the site outright” mean?</b> You receive all source code, the content you supplied, and the domain. No third‑party lock‑in; you can move or modify the site yourself.</p>\n<p><b>Do I need to pay a monthly hosting fee?</b> No. Hosting is provided at <b>$0/month</b> through Cloudflare Pages and GitHub, included in the project price.</p>\n<p><b>Can I add the admin panel to an existing site I already have?</b> Yes. The Signature service works on new sites or on sites you already own. We integrate the panel without disrupting your current pages.</p>\n<p>Ready to add a custom admin panel? <a href=\"/signature-website-design-service/\">Start your Signature project</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What does “own the site outright” mean?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You receive all source code, the content you supplied, and the domain. No third‑party lock‑in; you can move or modify the site yourself."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need to pay a monthly hosting fee?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Hosting is provided at **$0/month** through Cloudflare Pages and GitHub, included in the project price."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I add the admin panel to an existing site I already have?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. The Signature service works on new sites or on sites you already own. We integrate the panel without disrupting your current pages."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "order custom admin panel"
+ ],
+ "updated": "2027-01-01",
+ "draft_id": "d95fb1646d",
+ "source": "seo"
+}
