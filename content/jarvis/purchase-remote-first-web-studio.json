@@ -1,0 +1,45 @@
+{
+ "path": "/purchase-remote-first-web-studio/",
+ "title": "Purchase Remote‑First Web Studio",
+ "h1": "Purchase Remote‑First Web Studio",
+ "description": "You want a website that you own outright, with zero monthly hosting fees. At Everbuilt Studio you get custom design, full code ownership, and free hosting",
+ "html": "<h1>Purchase Remote‑First Web Studio</h1>\n<p>You want a website that you own outright, with zero monthly hosting fees. At Everbuilt Studio you get custom design, full code ownership, and free hosting on Cloudflare Pages and GitHub.</p>\n<h2>How it works for a new business owner</h2>\n<ol><li>Choose a package on the site.</li><li>We build up to 5 pages in about a week.</li><li>You review the design; if you don’t like it, you keep the original layout.</li><li>We hand over the code, content, and domain to you.</li><li>You host it for free on Cloudflare Pages and GitHub.</li></ol>\n<h2>What you get / cost</h2>\n<ul><li><b>Launch package</b>: $2,950, up to 5 pages, custom design, contact forms, SEO basics.</li><li><b>Signature package</b>: $7,500, unlimited sections, galleries, admin panel, spreadsheet events, email and form integrations.</li><li><b>Platform package</b>: $15 K, web apps, SaaS MVPs, mobile apps.</li><li>50 % deposit, balance at launch.</li><li>90 days of free care after launch.</li><li>Optional care plans: $295/month or $595/month, cancel anytime.</li><li>Hosting is $0/month on Cloudflare Pages and GitHub.</li></ul>\n<h2>FAQ</h2>\n<p><b>Do I need to pay for hosting?</b> No. Hosting is free on Cloudflare Pages and GitHub.</p>\n<p><b>Can I keep my existing domain?</b> Yes. You own the domain and can point it to the new site.</p>\n<p><b>What if I need changes after launch?</b> You get 90 days of free care. After that, you can choose a care plan or handle updates yourself.</p>\n<p><a href=\"https://everbuiltstudio.com/free-homepage-remake/\">Get started with a free homepage remake →</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Do I need to pay for hosting?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Hosting is free on Cloudflare Pages and GitHub."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I keep my existing domain?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. You own the domain and can point it to the new site."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What if I need changes after launch?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You get 90 days of free care. After that, you can choose a care plan or handle updates yourself."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "purchase remote-first web studio"
+ ],
+ "updated": "2027-01-01",
+ "draft_id": "d446d78c7b",
+ "source": "seo"
+}
