@@ -1,0 +1,45 @@
+{
+ "path": "/purchase-5-page-custom-design/",
+ "title": "Purchase a 5‑Page Custom Design",
+ "h1": "Purchase a 5‑Page Custom Design",
+ "description": "You can buy a fully custom website with up to five pages for $2,950. The code, content, and domain stay yours.",
+ "html": "<h1>Purchase a 5‑Page Custom Design</h1>\n<p>You can buy a fully custom website with up to five pages for $2,950. The code, content, and domain stay yours.</p>\n<h2>How the 5‑Page Launch Works</h2>\n<ol><li>Sign up on the <b>/custom-website-launch-package/</b> page.</li><li>We create a custom design for your five pages.</li><li>You review the design; if you’re not satisfied, you keep the current design.</li><li>We build, test, and launch your site in about a week.</li><li>You receive a fully functional site with contact forms and basic SEO.</li></ol>\n<h2>What You Get / Costs / Limits</h2>\n<ul><li><b>Price:</b> $2,950 (50% deposit, balance at launch).</li><li><b>Pages:</b> Up to 5.</li><li><b>Hosting:</b> $0/month on Cloudflare Pages and GitHub.</li><li><b>Support:</b> 90 days of free care after launch; optional care plans at $295/month or $595/month, cancel anytime.</li><li><b>Ownership:</b> You own the code, content, and domain outright.</li></ul>\n<h2>FAQ</h2>\n<p><b>Do I need to pay for hosting?</b> No. Hosting is free on Cloudflare Pages and GitHub.</p>\n<p><b>What happens if I don’t like the design?</b> You keep the design you already have; no payment is required for the remake.</p>\n<p><b>Can I add more pages later?</b> Yes, but additional pages would be part of a separate project or an upgrade to a higher tier.</p>\n<p><a href=\"https://everbuiltstudio.com/custom-website-launch-package/\">Start your 5‑page custom design today</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Do I need to pay for hosting?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Hosting is free on Cloudflare Pages and GitHub."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What happens if I don’t like the design?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You keep the design you already have; no payment is required for the remake."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I add more pages later?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, but additional pages would be part of a separate project or an upgrade to a higher tier."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "purchase 5 page custom design"
+ ],
+ "updated": "2027-01-02",
+ "draft_id": "df008b1eaa",
+ "source": "seo"
+}
